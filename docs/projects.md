@@ -79,7 +79,7 @@ Turns natural language into editable interfaces on the canvas, with parallel mul
 
 - Category: Editable canvas and vector design; Core candidate.
 - Scope boundary: Model integration and framework export need to be verified item by item; it is a separate repository and is not merged with open-pencil for metrics.
-- Maintenance: Commits within the last 90 days; 208 commits in 30 days, 824 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 208 commits in 30 days, 823 commits in 90 days.
 - License: [MIT](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/LICENSE); Open license verified. Repository license file verified; third-party assets, fonts, data and hosted services are not automatically covered by the code license.
 - Feature verified: 2026-11-18; [Source 1](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/README.md#L44).
 
@@ -149,7 +149,7 @@ Ports OpenDesign's design Skills, brand design system and examples for use insid
 
 - Category: Front-end design, motion and review Skills; Core candidate.
 - Scope boundary: Not the OpenDesign desktop app; examples, brand resources and generated results must be checked under their own use conditions.
-- Maintenance: Commits within the last 90 days; 186 commits in 30 days, 478 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 185 commits in 30 days, 478 commits in 90 days.
 - License: [MIT](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/LICENSE); Open license verified. Repository license file verified; third-party assets, fonts, data and hosted services are not automatically covered by the code license.
 - Feature verified: 2026-11-18; [Source 1](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/README.md#L7).
 
@@ -192,6 +192,26 @@ An agent skill for the small details that make interfaces feel better: animation
 - Maintenance: Commits within the last 90 days; 4 commits in 30 days, 4 commits in 90 days.
 - License: [MIT](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/LICENSE); Open license verified. Repo root LICENSE is MIT; external resources, fonts and sample assets referenced by SKILL.md follow their own terms.
 - Feature verified: 2026-11-26; [Source 1](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/README.md#L7) · [Source 2](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/README.md#L9) · [Source 3](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/README.md#L14).
+
+## [reanimate](https://github.com/NiazMorshed2007/reanimate)
+
+A Claude Code skill for reverse-engineering web motion: record a reference site, screen recording or GIF, break it down frame by frame into timing, easing and stagger tables, rebuild it with the project's existing CSS, Framer Motion, GSAP or three.js, then record again to compare pixels and timing.
+
+- Category: Front-end design, motion and review Skills; Core candidate.
+- Scope boundary: Requires Bun 1.1+ and supports macOS and Linux only (Windows is untested); installs a static ffmpeg in the skill directory on first run; rebuilds using the project's existing CSS, Framer Motion, GSAP or three.js, matching motion rather than appearance; typically iterates 2-5 rounds and reports remaining differences; recreating motion from other sites grants no rights to their designs, brands or assets, so check permissions before commercial use.
+- Maintenance: Commits within the last 90 days; 0 commits in 30 days, 20 commits in 90 days.
+- License: [MIT](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/LICENSE); Open license verified. Repo root LICENSE is MIT; the static ffmpeg installed with the skill and the brands and assets of referenced sites have their own licenses, and MIT grants no rights to those sites.
+- Feature verified: 2026-12-03; [Source 1](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L3) · [Source 2](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L41) · [Source 3](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L47) · [Source 4](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L49).
+
+## [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill)
+
+A general-purpose motion-design skill from LottieFiles: establish timing, easing, choreography and emotional intent before coding, with an eight-step checklist, motion archetypes, duration/easing lookup tables and a UI-focused take on Disney's 12 principles.
+
+- Category: Front-end design, motion and review Skills; Core candidate.
+- Scope boundary: Focused on UI motion—buttons, cards, modals, page transitions, micro-interactions, loading/success/error states and scroll-triggered effects—not rendered-video production; the skill is implementation-agnostic, and exporting MP4/GIF/WebM/dotLottie/Lottie JSON requires LottieFiles' hosted Creator MCP service, subject to its own terms and account requirements; its principles and lookup tables are heuristics, so effects still need checking in real browsers and with assistive technology.
+- Maintenance: Commits within the last 90 days; 5 commits in 30 days, 5 commits in 90 days.
+- License: [MIT](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/LICENSE); Open license verified. Repo root LICENSE is MIT; LottieFiles Creator MCP is an external hosted service, so its service terms, account requirements and export-asset rights are separate.
+- Feature verified: 2026-12-03; [Source 1](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L12) · [Source 2](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L26) · [Source 3](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L50) · [Source 4](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L60).
 
 ## [cc-skills](https://github.com/samber/cc-skills)
 

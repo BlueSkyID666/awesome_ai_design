@@ -79,7 +79,7 @@
 
 - 分类：可编辑画布与矢量设计；核心候选。
 - 适用边界：模型接入和框架导出需逐项验证；它是独立仓库，不与 open-pencil 合并计算指标。
-- 维护状态：近90天有提交；30 天提交 208 次，90 天提交 824 次。
+- 维护状态：近90天有提交；30 天提交 208 次，90 天提交 823 次。
 - 许可：[MIT](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/README.md#L44)。
 
@@ -149,7 +149,7 @@ Together AI 出品的反 AI 味设计技能：从 50 套材料化主题里发三
 
 - 分类：前端设计、动效与审查 Skills；核心候选。
 - 适用边界：不是 OpenDesign 桌面应用；示例、品牌资源和生成结果按各自使用条件核验。
-- 维护状态：近90天有提交；30 天提交 186 次，90 天提交 478 次。
+- 维护状态：近90天有提交；30 天提交 185 次，90 天提交 478 次。
 - 许可：[MIT](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/README.md#L7)。
 
@@ -192,6 +192,26 @@ Together AI 出品的反 AI 味设计技能：从 50 套材料化主题里发三
 - 维护状态：近90天有提交；30 天提交 4 次，90 天提交 4 次。
 - 许可：[MIT](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；SKILL.md 引用的外部资源、字体与示例素材按各自条款核验。
 - 功能核验：2026-11-26；[来源1](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/README.md#L7) · [来源2](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/README.md#L9) · [来源3](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/README.md#L14)。
+
+## [reanimate](https://github.com/NiazMorshed2007/reanimate)
+
+逆向复刻网页动效的 Claude Code 技能：录制参考站点/录屏/ GIF，逐帧拆出时长、缓动与错峰表，用项目已有的 CSS、Framer Motion、GSAP 或 three.js 重建，再录一遍对比像素与时序。
+
+- 分类：前端设计、动效与审查 Skills；核心候选。
+- 适用边界：需 Bun 1.1+，仅 macOS 与 Linux（Windows 未测试），首次运行会把静态 ffmpeg 装进技能目录；默认只对齐运动、外观留给你，通常 2–5 轮迭代，5 轮后仍不匹配的差异会列进报告；复刻他人站点动效不产生对原设计、品牌与素材的授权，商用前需自行核验。
+- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 20 次。
+- 许可：[MIT](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；随技能安装的静态 ffmpeg 与被复刻站点的品牌、素材各有许可，MIT 不授予参考站点任何权利。
+- 功能核验：2026-12-03；[来源1](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L3) · [来源2](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L41) · [来源3](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L47) · [来源4](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L49)。
+
+## [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill)
+
+LottieFiles 出的通用动效原则技能：先定时机、缓动、编排与情绪意图再写代码，含 8 步清单、动效人格原型、时长/缓动查表与 UI 版迪士尼 12 原则。
+
+- 分类：前端设计、动效与审查 Skills；核心候选。
+- 适用边界：面向 UI 动效（按钮、卡片、模态、页面转场、微交互、加载/成功/错误态、滚动触发），不是成片渲染工具；技能本身实现无关，要导出 MP4/GIF/WebM/dotLottie/Lottie JSON 需另接 LottieFiles 托管的 Creator MCP 服务，其条款与账号要求另计；原则与查表是经验规则，效果仍需在真实浏览器与辅助技术下验证。
+- 维护状态：近90天有提交；30 天提交 5 次，90 天提交 5 次。
+- 许可：[MIT](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；LottieFiles Creator MCP 是外部托管服务，其服务条款、账号与导出素材授权另计。
+- 功能核验：2026-12-03；[来源1](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L12) · [来源2](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L26) · [来源3](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L50) · [来源4](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L60)。
 
 ## [cc-skills](https://github.com/samber/cc-skills)
 

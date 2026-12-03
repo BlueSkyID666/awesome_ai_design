@@ -79,7 +79,7 @@ AI, CLI और MCP वाला प्रोग्रामेबल डिज�
 
 - श्रेणी: संपादन-योग्य कैनवास और वेक्टर डिज़ाइन; मुख्य उम्मीदवार।
 - लागू सीमा: मॉडल इंटीग्रेशन और फ़्रेमवर्क एक्सपोर्ट अलग-अलग जाँचने होंगे; यह स्वतंत्र रिपॉज़िटरी है, open-pencil के साथ मीट्रिक मिलाकर नहीं गिने जाते।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 208 कमिट, 90 दिन में 824 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 208 कमिट, 90 दिन में 823 कमिट।
 - लाइसेंस: [MIT](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/LICENSE); खुला लाइसेंस सत्यापित। रिपॉज़िटरी की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी सामग्री, फ़ॉन्ट, डेटा और होस्टेड सेवाएँ कोड लाइसेंस से स्वतः अनुमति नहीं पातीं।
 - फ़ंक्शन सत्यापन: 2026-11-18; [स्रोत1](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/README.md#L44)।
 
@@ -149,7 +149,7 @@ OpenDesign के डिज़ाइन Skills, ब्रांड डिज़�
 
 - श्रेणी: फ्रंटएंड डिज़ाइन, मोशन और समीक्षा Skills; मुख्य उम्मीदवार।
 - लागू सीमा: OpenDesign डेस्कटॉप ऐप नहीं है; उदाहरण, ब्रांड संसाधन और जनरेटेड परिणाम अपने-अपने उपयोग-शर्तों पर जाँचें।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 186 कमिट, 90 दिन में 478 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 185 कमिट, 90 दिन में 478 कमिट।
 - लाइसेंस: [MIT](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/LICENSE); खुला लाइसेंस सत्यापित। रिपॉज़िटरी की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी सामग्री, फ़ॉन्ट, डेटा और होस्टेड सेवाएँ कोड लाइसेंस से स्वतः अनुमति नहीं पातीं।
 - फ़ंक्शन सत्यापन: 2026-11-18; [स्रोत1](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/README.md#L7)।
 
@@ -192,6 +192,26 @@ brief से डिलीवरेबल SVG और ब्रांड-गाइ
 - मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 4 कमिट, 90 दिन में 4 कमिट।
 - लाइसेंस: [MIT](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/LICENSE); खुला लाइसेंस सत्यापित। जड़ LICENSE MIT है; SKILL.md में उद्धृत बाहरी संसाधन, फ़ॉन्ट और नमूना सामग्री अपनी-अपनी शर्तों के अधीन हैं।
 - फ़ंक्शन सत्यापन: 2026-11-26; [स्रोत1](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/README.md#L7) · [स्रोत2](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/README.md#L9) · [स्रोत3](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/README.md#L14)।
+
+## [reanimate](https://github.com/NiazMorshed2007/reanimate)
+
+वेब motion की reverse engineering के लिए Claude Code skill: संदर्भ साइट, screen recording या GIF रिकॉर्ड करती है, फ्रेम-दर-फ्रेम timing, easing और stagger तालिकाएँ बनाती है, परियोजना के मौजूदा CSS, Framer Motion, GSAP या three.js से उसे फिर बनाती है, फिर pixels और timing की तुलना के लिए दोबारा रिकॉर्ड करती है।
+
+- श्रेणी: फ्रंटएंड डिज़ाइन, मोशन और समीक्षा Skills; मुख्य उम्मीदवार।
+- लागू सीमा: Bun 1.1+ चाहिए और केवल macOS तथा Linux समर्थित हैं (Windows का परीक्षण नहीं हुआ); पहली बार चलाने पर skill directory में static ffmpeg इंस्टॉल होता है; परियोजना के मौजूदा CSS, Framer Motion, GSAP या three.js से पुनर्निर्माण करके रूप के बजाय गति मिलाती है; आम तौर पर 2-5 दौर दोहराती है और शेष अंतर की रिपोर्ट देती है; दूसरी साइटों की गति फिर बनाने से उनके design, brand या सामग्री के अधिकार नहीं मिलते, इसलिए व्यावसायिक उपयोग से पहले अनुमति जाँचें।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 0 कमिट, 90 दिन में 20 कमिट।
+- लाइसेंस: [MIT](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/LICENSE); खुला लाइसेंस सत्यापित। रिपॉज़िटरी की जड़ LICENSE MIT है; skill के साथ इंस्टॉल होने वाला static ffmpeg और संदर्भ साइटों के brand व सामग्री अपने लाइसेंस पर हैं, और MIT उन साइटों के अधिकार नहीं देता।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L3) · [स्रोत2](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L41) · [स्रोत3](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L47) · [स्रोत4](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L49)।
+
+## [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill)
+
+LottieFiles की सामान्य motion-design skill: कोड लिखने से पहले timing, easing, choreography और भावनात्मक उद्देश्य तय करती है; इसमें 8-चरण की checklist, motion archetypes, duration/easing lookup tables और Disney के 12 सिद्धांतों का UI-केंद्रित रूप शामिल है।
+
+- श्रेणी: फ्रंटएंड डिज़ाइन, मोशन और समीक्षा Skills; मुख्य उम्मीदवार।
+- लागू सीमा: UI motion (buttons, cards, modals, page transitions, micro-interactions, loading/success/error states और scroll-triggered effects) पर केंद्रित है, वीडियो रेंडरिंग पर नहीं; skill implementation-agnostic है और MP4/GIF/WebM/dotLottie/Lottie JSON export के लिए LottieFiles की hosted Creator MCP service चाहिए, जिसकी अपनी शर्तें और account requirements हैं; इसके सिद्धांत और lookup tables अनुभव-आधारित नियम हैं, इसलिए प्रभावों को वास्तविक browsers और assistive technology में जाँचना चाहिए।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 5 कमिट, 90 दिन में 5 कमिट।
+- लाइसेंस: [MIT](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/LICENSE); खुला लाइसेंस सत्यापित। रिपॉज़िटरी की जड़ LICENSE MIT है; LottieFiles Creator MCP बाहरी hosted service है, इसलिए उसकी सेवा-शर्तें, account requirements और export सामग्री के अधिकार अलग हैं।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L12) · [स्रोत2](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L26) · [स्रोत3](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L50) · [स्रोत4](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L60)।
 
 ## [cc-skills](https://github.com/samber/cc-skills)
 

@@ -79,7 +79,7 @@ Convierte lenguaje natural en interfaces editables sobre el lienzo, con diseño 
 
 - Categoría: Lienzos editables y diseño vectorial; Candidato principal.
 - Frontera de aplicación: La integración de modelos y la exportación a frameworks deben verificarse caso por caso; es un repositorio independiente y sus métricas no se combinan con las de open-pencil.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 208 commits en 30 días, 824 en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 208 commits en 30 días, 823 en 90 días.
 - Licencia: [MIT](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/LICENSE); Licencia abierta verificada. Verificado en el archivo de licencia del repositorio; los materiales de terceros, las fuentes, los datos y los servicios gestionados no se licencian automáticamente junto con el código.
 - Verificación funcional: 2026-11-18; [Fuente 1](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/README.md#L44).
 
@@ -149,7 +149,7 @@ Adapta al coding agent las design Skills, el sistema de diseño de marca y los e
 
 - Categoría: Skills de diseño front-end, animación y revisión; Candidato principal.
 - Frontera de aplicación: No es la aplicación de escritorio de OpenDesign; los ejemplos, los recursos de marca y los resultados generados deben verificarse según sus propias condiciones de uso.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 186 commits en 30 días, 478 en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 185 commits en 30 días, 478 en 90 días.
 - Licencia: [MIT](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/LICENSE); Licencia abierta verificada. Verificado en el archivo de licencia del repositorio; los materiales de terceros, las fuentes, los datos y los servicios gestionados no se licencian automáticamente junto con el código.
 - Verificación funcional: 2026-11-18; [Fuente 1](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/README.md#L7).
 
@@ -192,6 +192,26 @@ Skill de agente para los pequeños detalles que hacen que una interfaz se sienta
 - Estado de mantenimiento: Con commits en los últimos 90 días; 4 commits en 30 días, 4 en 90 días.
 - Licencia: [MIT](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/LICENSE); Licencia abierta verificada. La LICENSE raíz es MIT; los recursos externos, fuentes y materiales de ejemplo citados por SKILL.md siguen sus propias condiciones.
 - Verificación funcional: 2026-11-26; [Fuente 1](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/README.md#L7) · [Fuente 2](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/README.md#L9) · [Fuente 3](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/README.md#L14).
+
+## [reanimate](https://github.com/NiazMorshed2007/reanimate)
+
+Skill de Claude Code para ingeniería inversa del movimiento web: graba un sitio de referencia, una grabación de pantalla o un GIF, lo desglosa fotograma a fotograma en tablas de ritmo, easing y desfases, lo reconstruye con el CSS, Framer Motion, GSAP o three.js que ya use el proyecto y vuelve a grabar para comparar píxeles y tiempos.
+
+- Categoría: Skills de diseño front-end, animación y revisión; Candidato principal.
+- Frontera de aplicación: Requiere Bun 1.1+ y solo admite macOS y Linux (Windows no está probado); en la primera ejecución instala un ffmpeg estático en el directorio de la skill; reconstruye con el CSS, Framer Motion, GSAP o three.js existentes en el proyecto y busca igualar el movimiento, no la apariencia; suele iterar de 2 a 5 rondas e informa de las diferencias restantes; recrear el movimiento de otros sitios no concede derechos sobre sus diseños, marcas ni materiales, así que verifica los permisos antes de usarlo comercialmente.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 0 commits en 30 días, 20 en 90 días.
+- Licencia: [MIT](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/LICENSE); Licencia abierta verificada. La LICENSE raíz del repositorio es MIT; el ffmpeg estático instalado con la skill y las marcas y materiales de los sitios de referencia tienen sus propias licencias, y MIT no concede derechos sobre esos sitios.
+- Verificación funcional: 2026-12-03; [Fuente 1](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L3) · [Fuente 2](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L41) · [Fuente 3](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L47) · [Fuente 4](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L49).
+
+## [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill)
+
+Skill de principios generales de movimiento de LottieFiles: define el ritmo, la aceleración, la coreografía y la intención emocional antes de escribir código, con una lista de 8 pasos, arquetipos de movimiento, tablas de duración y easing, y una adaptación para UI de los 12 principios de Disney.
+
+- Categoría: Skills de diseño front-end, animación y revisión; Candidato principal.
+- Frontera de aplicación: Se centra en el movimiento de UI (botones, tarjetas, modales, transiciones de página, microinteracciones, estados de carga/éxito/error y efectos activados al desplazarse), no en renderizar vídeo; la skill no depende de una implementación y exportar MP4/GIF/WebM/dotLottie/Lottie JSON requiere el servicio alojado Creator MCP de LottieFiles, sujeto a sus propias condiciones y requisitos de cuenta; sus principios y tablas son heurísticos, por lo que los efectos aún deben comprobarse en navegadores reales y con tecnología de asistencia.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 5 commits en 30 días, 5 en 90 días.
+- Licencia: [MIT](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/LICENSE); Licencia abierta verificada. La LICENSE raíz del repositorio es MIT; LottieFiles Creator MCP es un servicio externo alojado, por lo que sus condiciones de servicio, requisitos de cuenta y derechos sobre los archivos exportados son independientes.
+- Verificación funcional: 2026-12-03; [Fuente 1](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L12) · [Fuente 2](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L26) · [Fuente 3](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L50) · [Fuente 4](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L60).
 
 ## [cc-skills](https://github.com/samber/cc-skills)
 

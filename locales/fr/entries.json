@@ -289,5 +289,19 @@
     "boundary": "La génération des médias coûte de l'argent et dépend de services externes : le CLI Monid par défaut (clé d'API et solde, Seedance 2.0 facturé au clip, environ 27 USD pour une chaîne de six scènes en 1080p), le CLI Higgsfield pour les images fixes et comme facturation de secours, plus ffmpeg/ffprobe et Python avec Pillow, le CLI Codex étant optionnel pour les fixes via un abonnement ChatGPT. L'option mobile rend une seconde chaîne 9:16 et double les générations vidéo. Les mp4/webp générés ne sont pas livrés dans le dépôt. Le dernier commit date du 2026-07-29 et le skill revérifie l'endpoint et les tarifs Monid à chaque build, le coût réel dépendant donc du fournisseur.",
     "license_label": "MIT",
     "license_note": "La LICENSE racine est MIT et couvre le skill, les prompts et le moteur de scrub ; les services et modèles Monid, Higgsfield, Seedance, Kling et GPT Image ont leurs propres conditions, et la publiabilité des médias générés se vérifie séparément."
+  },
+  "LottieFiles/motion-design-skill": {
+    "name": "Motion Design Skill",
+    "description": "Skill de principes généraux d'animation de LottieFiles : définir le timing, l'easing, la chorégraphie et l'intention émotionnelle avant de coder, avec une checklist en 8 étapes, des archétypes de mouvement, des tableaux de durée et d'easing et une adaptation des 12 principes de Disney à l'UI.",
+    "boundary": "Ciblé sur l'animation d'UI (boutons, cartes, modales, transitions de page, micro-interactions, états de chargement/réussite/erreur et effets déclenchés au défilement), pas sur le rendu vidéo ; le skill est indépendant de l'implémentation et l'export MP4/GIF/WebM/dotLottie/Lottie JSON exige le service Creator MCP hébergé par LottieFiles, soumis à ses propres conditions et exigences de compte ; ses principes et tableaux sont des heuristiques, les effets doivent donc être vérifiés dans de vrais navigateurs et avec des technologies d'assistance.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE racine du dépôt est MIT ; LottieFiles Creator MCP est un service hébergé externe, ses conditions de service, exigences de compte et droits sur les fichiers exportés sont donc distincts."
+  },
+  "NiazMorshed2007/reanimate": {
+    "name": "reanimate",
+    "description": "Skill Claude Code de rétro-ingénierie du mouvement web : enregistre un site de référence, une capture d'écran vidéo ou un GIF, le décompose image par image en tableaux de timing, d'easing et de décalage, le reconstruit avec le CSS, Framer Motion, GSAP ou three.js déjà utilisés par le projet, puis enregistre à nouveau pour comparer pixels et timing.",
+    "boundary": "Nécessite Bun 1.1+ et prend en charge macOS et Linux uniquement (Windows n'a pas été testé) ; installe un ffmpeg statique dans le répertoire du skill lors de la première exécution ; reconstruit avec le CSS, Framer Motion, GSAP ou three.js existants du projet en reproduisant le mouvement, pas l'apparence ; effectue généralement 2 à 5 cycles et signale les différences restantes ; reproduire le mouvement d'autres sites n'accorde aucun droit sur leurs designs, marques ou médias, vérifiez donc les autorisations avant tout usage commercial.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE racine du dépôt est MIT ; le ffmpeg statique installé avec le skill et les marques et médias des sites de référence ont leurs propres licences, et MIT n'accorde aucun droit sur ces sites."
   }
 }

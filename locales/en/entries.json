@@ -289,5 +289,19 @@
     "boundary": "Asset generation costs money and depends on external services: the Monid CLI by default (API key and balance, Seedance 2.0 billed per clip, about $27 for a six-scene 1080p chain), the Higgsfield CLI for stills and as fallback biller, plus ffmpeg/ffprobe and Python with Pillow, with the Codex CLI optional for stills on a ChatGPT subscription. The mobile option renders a second 9:16 chain and doubles video generations. Generated mp4/webp assets are not shipped in the repo. The last commit is 2026-07-29, and the skill re-checks the Monid endpoint and pricing on every build, so real cost follows the provider.",
     "license_label": "MIT",
     "license_note": "Repo root LICENSE is MIT and covers the skill, prompts and scrub engine; the Monid, Higgsfield, Seedance, Kling and GPT Image services and models carry their own terms, and publishability of generated assets must be checked separately."
+  },
+  "LottieFiles/motion-design-skill": {
+    "name": "Motion Design Skill",
+    "description": "A general-purpose motion-design skill from LottieFiles: establish timing, easing, choreography and emotional intent before coding, with an eight-step checklist, motion archetypes, duration/easing lookup tables and a UI-focused take on Disney's 12 principles.",
+    "boundary": "Focused on UI motion—buttons, cards, modals, page transitions, micro-interactions, loading/success/error states and scroll-triggered effects—not rendered-video production; the skill is implementation-agnostic, and exporting MP4/GIF/WebM/dotLottie/Lottie JSON requires LottieFiles' hosted Creator MCP service, subject to its own terms and account requirements; its principles and lookup tables are heuristics, so effects still need checking in real browsers and with assistive technology.",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE is MIT; LottieFiles Creator MCP is an external hosted service, so its service terms, account requirements and export-asset rights are separate."
+  },
+  "NiazMorshed2007/reanimate": {
+    "name": "reanimate",
+    "description": "A Claude Code skill for reverse-engineering web motion: record a reference site, screen recording or GIF, break it down frame by frame into timing, easing and stagger tables, rebuild it with the project's existing CSS, Framer Motion, GSAP or three.js, then record again to compare pixels and timing.",
+    "boundary": "Requires Bun 1.1+ and supports macOS and Linux only (Windows is untested); installs a static ffmpeg in the skill directory on first run; rebuilds using the project's existing CSS, Framer Motion, GSAP or three.js, matching motion rather than appearance; typically iterates 2-5 rounds and reports remaining differences; recreating motion from other sites grants no rights to their designs, brands or assets, so check permissions before commercial use.",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE is MIT; the static ffmpeg installed with the skill and the brands and assets of referenced sites have their own licenses, and MIT grants no rights to those sites."
   }
 }

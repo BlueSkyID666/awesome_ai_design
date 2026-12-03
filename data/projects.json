@@ -1474,5 +1474,43 @@
       "source": "https://github.com/oso95/scroll-world/blob/71cc36d3bb150248ae36a2c552f9cbf88802a79c/LICENSE",
       "note": "仓库根 LICENSE 为 MIT，覆盖技能、提示词与 scrub 引擎代码；Monid、Higgsfield、Seedance、Kling、GPT Image 等服务与模型的使用条款、生成素材的可发布性各自另计。"
     }
+  },
+  {
+    "repo": "LottieFiles/motion-design-skill",
+    "name": "Motion Design Skill",
+    "category": "skills",
+    "scope": "core",
+    "description": "LottieFiles 出的通用动效原则技能：先定时机、缓动、编排与情绪意图再写代码，含 8 步清单、动效人格原型、时长/缓动查表与 UI 版迪士尼 12 原则。",
+    "boundary": "面向 UI 动效（按钮、卡片、模态、页面转场、微交互、加载/成功/错误态、滚动触发），不是成片渲染工具；技能本身实现无关，要导出 MP4/GIF/WebM/dotLottie/Lottie JSON 需另接 LottieFiles 托管的 Creator MCP 服务，其条款与账号要求另计；原则与查表是经验规则，效果仍需在真实浏览器与辅助技术下验证。",
+    "baseline": false,
+    "reviewed_at": "2026-12-03",
+    "readme_path": "README.md",
+    "evidence": [
+      {"path": "README.md", "line": 12, "url": "https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L12", "note": "官方 README 的通用动效原则、实现无关定位；非实机测试"},
+      {"path": "README.md", "line": 26, "url": "https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L26", "note": "官方 README 的导出需接 Creator MCP；非实机测试"},
+      {"path": "README.md", "line": 50, "url": "https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L50", "note": "官方 README 的 UI 版迪士尼原则与编排哲学；非实机测试"},
+      {"path": "README.md", "line": 60, "url": "https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L60", "note": "官方 README 的激活场景为 UI 动画与微交互；非实机测试"}
+    ],
+    "evidence_commit": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+    "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/LICENSE", "note": "仓库根 LICENSE 为 MIT；LottieFiles Creator MCP 是外部托管服务，其服务条款、账号与导出素材授权另计。"}
+  },
+  {
+    "repo": "NiazMorshed2007/reanimate",
+    "name": "reanimate",
+    "category": "skills",
+    "scope": "core",
+    "description": "逆向复刻网页动效的 Claude Code 技能：录制参考站点/录屏/ GIF，逐帧拆出时长、缓动与错峰表，用项目已有的 CSS、Framer Motion、GSAP 或 three.js 重建，再录一遍对比像素与时序。",
+    "boundary": "需 Bun 1.1+，仅 macOS 与 Linux（Windows 未测试），首次运行会把静态 ffmpeg 装进技能目录；默认只对齐运动、外观留给你，通常 2–5 轮迭代，5 轮后仍不匹配的差异会列进报告；复刻他人站点动效不产生对原设计、品牌与素材的授权，商用前需自行核验。",
+    "baseline": false,
+    "reviewed_at": "2026-12-03",
+    "readme_path": "README.md",
+    "evidence": [
+      {"path": "README.md", "line": 3, "url": "https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L3", "note": "官方 README 的「逆向复刻喜欢的动画」定位；非实机测试"},
+      {"path": "README.md", "line": 41, "url": "https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L41", "note": "官方 README 的 Bun/平台要求与首次安装 ffmpeg；非实机测试"},
+      {"path": "README.md", "line": 47, "url": "https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L47", "note": "官方 README 的用项目既有动画库重建；非实机测试"},
+      {"path": "README.md", "line": 49, "url": "https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/README.md#L49", "note": "官方 README 的 2–5 轮迭代与残留差异报告；非实机测试"}
+    ],
+    "evidence_commit": "3f7a55a2986a84ca2173e86ee9127eefe31d046d",
+    "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/LICENSE", "note": "仓库根 LICENSE 为 MIT；随技能安装的静态 ffmpeg 与被复刻站点的品牌、素材各有许可，MIT 不授予参考站点任何权利。"}
   }
 ]
