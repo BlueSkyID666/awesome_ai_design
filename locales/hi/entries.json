@@ -240,5 +240,54 @@
   "boundary": "आउटपुट raster पोस्टर, कवर और सोशल-इमेज है, इंटरफ़ेस या वेक्टर कार्य नहीं; असली छवि host में उपलब्ध generation/editing tools पर निर्भर करती है, क्योंकि रिपॉज़िटरी स्वयं कोई API कॉल नहीं रखता; GIF गति, छवि-भीतर पाठ और पारदर्शी पृष्ठभूमि स्रोत सामग्री व उपलब्ध उपकरण पर हैं; SKILL.md रिलीज़ तिथि, laurels, स्कोर, स्टूडियो ट्रेडमार्क या अनुशंसा गढ़ने से मना करता है; 36 लेआउट और चीनी/अंग्रेज़ी प्रीव्यू लेखक का स्वयं का प्रदर्शन हैं, कोई थर्ड-पार्टी मूल्यांकन नहीं।",
   "license_label": "MIT",
   "license_note": "जड़ LICENSE MIT है; पोस्टर प्रीव्यू लेखक-निर्मित नमूने हैं, जबकि असली शीर्षक, ट्रेडमार्क या थर्ड-पार्टी सामग्री दोबारा उपयोग करने के लिए अलग अनुमति चाहिए।"
+ },
+ "Leonxlnx/taste-skill": {
+  "name": "Taste Skill",
+  "description": "एक ही skill, design-taste-frontend (tasteskill 2.5.1): coding agent को एक design system से figma.com और x.ai स्तर की कंपनी-साइट बनवाती है, फिर headless Chrome में चार breakpoints पर नतीजा जाँचती है।",
+  "boundary": "इस रिपॉज़िटरी में अब यही skill है; high-end-visual-design, minimalist-ui और imagegen परिवार उसी install नाम से लेखक की दूसरी रिपॉज़िटरी में चले गए। scripts के लिए Node 22+ और लोकल Chrome/Edge/Chromium चाहिए, WebP व मोबाइल क्रॉप हेतु ffmpeg वैकल्पिक; कुछ इंस्टॉल नहीं होता और API key नहीं चाहिए, साथ आती Wikimedia Commons तस्वीरें offline चलती हैं जबकि और तस्वीरें या icons लाने में नेटवर्क लगता है। figma.com / x.ai का स्तर लेखक का स्वयं का लक्ष्य है, थर्ड-पार्टी बेंचमार्क नहीं; README में प्रायोजक, लेखक के TasteCode डेस्कटॉप ऐप का प्रचार और «कोई आधिकारिक टोकन नहीं» नोटिस है।",
+  "license_label": "MIT",
+  "license_note": "जड़ LICENSE MIT है (Copyright 2026 Leonxlnx); साथ आती या fetched Wikimedia Commons तस्वीरें अपने लाइसेंस व attribution पर रहती हैं, और स्थानांतरित skill रिपॉज़िटरी तथा TasteCode ऐप अलग लाइसेंस पर हैं।"
+ },
+ "tt-a1i/archify": {
+  "name": "Archify",
+  "description": "किसी विचार, प्रश्न या codebase को interactive HTML विज़ुअल बनाता है: 10 diagram प्रकार, 4 शैलियों में one-page उत्तर, architecture diagnosis और 1080p वीडियो सहित story walkthroughs; आउटपुट self-contained HTML है।",
+  "boundary": "HTML offline खुलता है और देखने वाले को Archify इंस्टॉल नहीं करना पड़ता, पर बाहरी साइट व map लिंक के लिए नेटवर्क चाहिए। skill वैकल्पिक update reminder हेतु एक स्थिर manifest पर GET कर सकता है (सफल जाँच के बाद लगभग 24 घंटे में एक बार, केवल सामान्य HTTP metadata जाता है, कुछ डाउनलोड या इंस्टॉल नहीं होता)। README में PackyCode और Infistar जैसे API-रीसेलर प्रायोजक हैं। लाइसेंस अब Apache-2.0 है, पुरानी MIT grants लागू रहती हैं (NOTICE, LICENSE-MIT) और DeepSeek Harness adapter MIT ही है; सॉफ़्टवेयर लाइसेंस Archify ट्रेडमार्क का अधिकार नहीं देता और आपकी रचना का स्वामित्व नहीं बदलता।",
+  "license_label": "Apache-2.0 + ऐतिहासिक MIT grants, DeepSeek Harness adapter MIT",
+  "license_note": "वर्तमान LICENSE Apache-2.0 है; NOTICE commit 82c7e0f089a02a4d514714adf37dc2061682da5f से पहले मिले योगदान और पहले प्रकाशित releases के MIT terms सुरक्षित रखता है (LICENSE-MIT), अलग से versioned DeepSeek Harness adapter MIT रहता है और थर्ड-पार्टी घटक अपने लाइसेंस पर; पुनर्वितरण में NOTICE व संबंधित लाइसेंस पाठ रखना ज़रूरी है।"
+ },
+ "Nutlope/hallmark": {
+  "name": "Hallmark",
+  "description": "Together AI की anti-AI-slop design skill: पचास material themes में से तीन बाँटती है, पेज को प्रोडक्ट के काम के अनुसार बनाती है, और contrast, focus, reduced motion, गढ़े तथ्य व टूटे मोबाइल layout पर Floor/Reflex स्तर के gates लगाती है।",
+  "boundary": "Node 18+ चाहिए और browser checks (sloplint --render, screenshots) के लिए लोकल ब्राउज़र। 755 तस्वीरें केवल Wikimedia Commons लिंक की सूची हैं, रिपॉज़िटरी में इमेज फ़ाइलें नहीं, हर तस्वीर अपने लाइसेंस व credit पर। /hallmark redesign सिस्टम व layout दोबारा लिखता है (restyle के लिए keep the layout, केवल बारीकियों के लिए polish कहें) और /hallmark audit सिर्फ़ रिपोर्ट देता है। themes की संख्या और «AI जैसा नहीं दिखता» दावा लेखक का है, कोई थर्ड-पार्टी मूल्यांकन नहीं।",
+  "license_label": "MIT",
+  "license_note": "जड़ LICENSE MIT है; photos.json केवल Wikimedia Commons पर होस्टेड तस्वीरों के लिंक रखता है, इमेज फ़ाइलें नहीं, अतः हर तस्वीर अपना लाइसेंस व attribution रखती है।"
+ },
+ "JCodesMore/ai-website-cloner-template": {
+  "name": "AI Website Cloner Template",
+  "description": "coding agent को एक URL दें और वह साइट को संपादन-योग्य Next.js 16, shadcn/ui व Tailwind v4 कोड में चार चरणों से दोबारा बनाता है: map, observe, build, compare।",
+  "boundary": "Node 24+ और browser access वाला agent चाहिए; लेखक Claude Code + Opus 5.5 सुझाता है। README का Not Intended For खंड phishing व impersonation, दूसरे का डिज़ाइन अपना बताना, और साइट की terms of service तोड़ना वर्जित करता है; logo, brand assets व मूल कॉपी उनके मालिकों की रहती है, इसलिए क्लोन से पहले अनुमति और ToS जाँच आपकी ज़िम्मेदारी है। README Swiftproxy residential proxies द्वारा प्रायोजित है, और MIT केवल टेम्पलेट व skill कोड कवर करता है, क्लोन की गई साइट के अधिकार नहीं।",
+  "license_label": "MIT",
+  "license_note": "जड़ LICENSE MIT है और केवल टेम्पलेट तथा clone-website skill को कवर करता है; क्लोन की गई साइट के ट्रेडमार्क, सामग्री, कॉपी व सेवा-शर्तें उस grant से बाहर हैं, और README phishing, impersonation व ToS उल्लंघन स्पष्टतः मना करता है।"
+ },
+ "zarazhangrui/frontend-slides": {
+  "name": "Frontend Slides",
+  "description": "HTML प्रस्तुतियों के लिए coding-agent skill: inline CSS/JS वाली एकल फ़ाइलें और शून्य dependencies, deck बनने से पहले तीन style previews, PowerPoint से वेब रूपांतरण और PDF export script।",
+  "boundary": "deck स्थिर 16:9 होते हैं। PPT रूपांतरण हेतु Python व python-pptx चाहिए, और PDF export Playwright से हर स्लाइड को 1920x1080 पर कैप्चर कर जोड़ता है (ज़रूरत पर Playwright स्वयं इंस्टॉल होता है), इसलिए animations कैप्चर नहीं होते। वैकल्पिक Bold template pack लेखक की दूसरी रिपॉज़िटरी beautiful-html-templates से आता है और progressively लोड होता है; उसके टेम्पलेट व मीडिया का लाइसेंस अलग जाँचें। अंतिम commit 2026-06-23 का है, यानी इस श्रेणी के दूसरे प्रोजेक्ट्स से कम सक्रिय।",
+  "license_label": "MIT",
+  "license_note": "जड़ LICENSE MIT है; वैकल्पिक Bold pack लेखक की beautiful-html-templates रिपॉज़िटरी की ओर जाता है, जिसके टेम्पलेट, फ़ॉन्ट व screenshots उसी रिपॉज़िटरी की शर्तों पर हैं।"
+ },
+ "jakubkrehel/skills": {
+  "name": "Jakub Krehel Skills",
+  "description": "सोलह interface-engineering skills: better-interface, better-ui, better-motion, better-typography, better-colors, better-accessibility, better-layout व better-writing स्क्रीन की समीक्षा-सुधार करते हैं, interface-review branch व pull request जाँचता है, break/state-machine/variant घटकों को stress-test करते हैं, और build-design Figma फ़ाइल या डिज़ाइन इमेज से लागू करता है।",
+  "boundary": "उसी लेखक की एकल-skill रिपॉज़िटरी make-interfaces-feel-better अलग दर्ज है; विषय मिलते-जुलते हैं पर install नाम अलग। afk आपकी अनुपस्थिति में सुधार खोजकर branch पर बनाता रहता है, और upskill प्रोजेक्ट व आपके पुराने agent sessions पढ़कर skills, hooks व automations सुझाता है, इसलिए चालू करने से पहले बदलाव का दायरा और डेटा-सीमाएँ तय करें। skills केवल नियम व प्रक्रिया देते हैं; नतीजे असली ब्राउज़र, कीबोर्ड व assistive technology में जाँचने होंगे।",
+  "license_label": "MIT",
+  "license_note": "जड़ LICENSE MIT है; skills द्वारा उद्धृत बाहरी संसाधन, फ़ॉन्ट व नमूना मीडिया, तथा लेखक की अन्य skill रिपॉज़िटरी अलग लाइसेंस पर हैं।"
+ },
+ "oso95/scroll-world": {
+  "name": "Scroll World",
+  "description": "किसी भी ब्रांड को scroll-नियंत्रित «दुनिया में उड़ान» landing page बनाता है: AI से बने isometric दृश्य-stills और camera-flight clips फ़्रेम-लॉक होकर एक बिना-कट long take बनते हैं, और scroll केवल timeline चलाता है।",
+  "boundary": "सामग्री बनाना खर्चीला है और बाहरी सेवाओं पर निर्भर: डिफ़ॉल्ट Monid CLI (API key व बैलेंस, Seedance 2.0 प्रति clip बिल, छह-दृश्य 1080p चेन लगभग $27), stills व fallback बिलिंग हेतु Higgsfield CLI, साथ में ffmpeg/ffprobe और Python+Pillow; ChatGPT सब्सक्रिप्शन से stills के लिए Codex CLI वैकल्पिक। मोबाइल विकल्प दूसरी 9:16 चेन बनाता है और video generations दोगुने करता है। बने mp4/webp रिपॉज़िटरी में नहीं आते। अंतिम commit 2026-07-29 का है, और skill हर build पर Monid endpoint व कीमत दोबारा जाँचता है, इसलिए असली लागत प्रदाता पर निर्भर है।",
+  "license_label": "MIT",
+  "license_note": "जड़ LICENSE MIT है और skill, prompts व scrub engine कवर करता है; Monid, Higgsfield, Seedance, Kling व GPT Image सेवाएँ-मॉडल अपनी शर्तों पर हैं, और बनी सामग्री प्रकाशित करने योग्य है या नहीं, अलग जाँचें।"
  }
 }

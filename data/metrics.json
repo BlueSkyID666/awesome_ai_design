@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-03T01:04:11+00:00",
+  "as_of": "2026-12-03T03:55:46+00:00",
   "window_days": [
     30,
     90
@@ -9,31 +9,31 @@
     "nexu-io/open-design": {
       "canonical_repo": "nexu-io/open-design",
       "url": "https://github.com/nexu-io/open-design",
-      "stars": 110761,
-      "forks": 12478,
+      "stars": 110784,
+      "forks": 12479,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "default_branch": "main",
-      "head_sha": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
-      "last_commit_at": "2026-12-01T07:40:59Z",
-      "commits_30d": 53,
-      "commits_90d": 369,
-      "pushed_at": "2026-12-02T18:05:06Z",
-      "updated_at": "2026-12-03T01:03:59Z",
+      "head_sha": "38e2182c06dc24eb22c7485c8713142132c830d9",
+      "last_commit_at": "2026-12-03T03:04:05Z",
+      "commits_30d": 54,
+      "commits_90d": 367,
+      "pushed_at": "2026-12-03T03:31:41Z",
+      "updated_at": "2026-12-03T03:54:56Z",
       "latest_release": {
         "tagName": "open-design-v0.27.3",
         "publishedAt": "2026-12-02T12:51:03Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "github/replica": {
       "canonical_repo": "github/replica",
       "url": "https://github.com/github/replica",
-      "stars": 430,
+      "stars": 431,
       "forks": 60,
       "archived": false,
       "disabled": false,
@@ -44,20 +44,20 @@
       "last_commit_at": "2026-11-30T11:16:04Z",
       "commits_30d": 83,
       "commits_90d": 156,
-      "pushed_at": "2026-12-03T00:58:45Z",
-      "updated_at": "2026-12-03T00:57:32Z",
+      "pushed_at": "2026-12-03T03:50:10Z",
+      "updated_at": "2026-12-03T03:08:17Z",
       "latest_release": {
         "tagName": "hub-v1.0.1",
         "publishedAt": "2026-11-10T18:11:35Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "OpenCoworkAI/open-codesign": {
       "canonical_repo": "OpenCoworkAI/open-codesign",
       "url": "https://github.com/OpenCoworkAI/open-codesign",
-      "stars": 8313,
+      "stars": 8314,
       "forks": 889,
       "archived": false,
       "disabled": false,
@@ -69,13 +69,13 @@
       "commits_30d": 23,
       "commits_90d": 150,
       "pushed_at": "2026-11-30T22:07:09Z",
-      "updated_at": "2026-12-02T23:46:24Z",
+      "updated_at": "2026-12-03T03:07:21Z",
       "latest_release": {
         "tagName": "v0.4.0",
         "publishedAt": "2026-11-27T16:09:14Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "langchain-ai/design-agent": {
@@ -95,7 +95,7 @@
       "pushed_at": "2026-12-01T01:46:09Z",
       "updated_at": "2026-12-02T16:56:11Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "vercel-labs/fx0": {
@@ -115,37 +115,37 @@
       "pushed_at": "2026-11-18T03:56:31Z",
       "updated_at": "2026-12-02T02:54:06Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "open-pencil/open-pencil": {
       "canonical_repo": "open-pencil/open-pencil",
       "url": "https://github.com/open-pencil/open-pencil",
-      "stars": 10276,
-      "forks": 1128,
+      "stars": 10277,
+      "forks": 1129,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "default_branch": "master",
-      "head_sha": "f5cd7ffbda38b98b5d773af71650ac78731c6f47",
-      "last_commit_at": "2026-12-02T21:40:06Z",
-      "commits_30d": 733,
-      "commits_90d": 1630,
-      "pushed_at": "2026-12-03T00:54:59Z",
-      "updated_at": "2026-12-03T00:39:20Z",
+      "head_sha": "c5a6d044342da6ba0a1fd73c4c6d723a8b0e4358",
+      "last_commit_at": "2026-12-03T03:14:03Z",
+      "commits_30d": 743,
+      "commits_90d": 1640,
+      "pushed_at": "2026-12-03T03:54:57Z",
+      "updated_at": "2026-12-03T03:48:53Z",
       "latest_release": {
-        "tagName": "v0.18.0-beta.1",
-        "publishedAt": "2026-12-01T04:21:09Z",
+        "tagName": "nightly",
+        "publishedAt": "2026-11-16T19:45:15Z",
         "isPrerelease": true
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "ZSeven-W/openpencil": {
       "canonical_repo": "ZSeven-W/openpencil",
       "url": "https://github.com/ZSeven-W/openpencil",
-      "stars": 7423,
+      "stars": 7425,
       "forks": 644,
       "archived": false,
       "disabled": false,
@@ -155,15 +155,15 @@
       "head_sha": "638fd3b6545e2dd57e520b92eb7ff9a292638946",
       "last_commit_at": "2026-11-25T05:30:26Z",
       "commits_30d": 208,
-      "commits_90d": 825,
+      "commits_90d": 824,
       "pushed_at": "2026-12-02T03:34:37Z",
-      "updated_at": "2026-12-02T22:11:37Z",
+      "updated_at": "2026-12-03T02:00:14Z",
       "latest_release": {
         "tagName": "v0.8.6",
         "publishedAt": "2026-11-22T23:29:00Z",
         "isPrerelease": true
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "velloo-design/velloo": {
@@ -187,37 +187,37 @@
         "publishedAt": "2026-09-14T08:55:14Z",
         "isPrerelease": true
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "onlook-dev/onlook": {
       "canonical_repo": "onlook-dev/onlook",
       "url": "https://github.com/onlook-dev/onlook",
-      "stars": 28136,
+      "stars": 28140,
       "forks": 2213,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "default_branch": "main",
-      "head_sha": "699522a3ca1c4c2ff39b1abeb4ffff0fbe5925eb",
-      "last_commit_at": "2026-12-02T19:38:55Z",
-      "commits_30d": 78,
-      "commits_90d": 78,
-      "pushed_at": "2026-12-03T00:54:23Z",
-      "updated_at": "2026-12-03T00:50:31Z",
+      "head_sha": "c98707ea8ec7a0708bc1bd726508709da6a62746",
+      "last_commit_at": "2026-12-03T03:08:58Z",
+      "commits_30d": 80,
+      "commits_90d": 80,
+      "pushed_at": "2026-12-03T03:34:52Z",
+      "updated_at": "2026-12-03T02:57:10Z",
       "latest_release": {
         "tagName": "v2.0.2",
         "publishedAt": "2026-11-19T16:47:05Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "penpot/penpot": {
       "canonical_repo": "penpot/penpot",
       "url": "https://github.com/penpot/penpot",
-      "stars": 63086,
+      "stars": 63096,
       "forks": 4524,
       "archived": false,
       "disabled": false,
@@ -226,23 +226,23 @@
       "default_branch": "develop",
       "head_sha": "4473b71b1371ebe24c3f0c1d426d029bf7eaa6e8",
       "last_commit_at": "2026-12-02T22:47:46Z",
-      "commits_30d": 678,
+      "commits_30d": 677,
       "commits_90d": 1634,
       "pushed_at": "2026-12-03T00:34:10Z",
-      "updated_at": "2026-12-02T22:30:20Z",
+      "updated_at": "2026-12-03T03:48:54Z",
       "latest_release": {
         "tagName": "2.19.5",
         "publishedAt": "2026-11-24T09:22:02Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "emilkowalski/skills": {
       "canonical_repo": "emilkowalski/skills",
       "url": "https://github.com/emilkowalski/skills",
-      "stars": 62199,
-      "forks": 3732,
+      "stars": 62235,
+      "forks": 3733,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -253,57 +253,57 @@
       "commits_30d": 14,
       "commits_90d": 23,
       "pushed_at": "2026-12-02T15:34:18Z",
-      "updated_at": "2026-12-03T01:04:00Z",
+      "updated_at": "2026-12-03T03:55:39Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "pbakaus/impeccable": {
       "canonical_repo": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable",
-      "stars": 120980,
-      "forks": 7288,
+      "stars": 121042,
+      "forks": 7298,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "default_branch": "main",
-      "head_sha": "1f09754570b3c56441a3a6af2dfb7b8e7fbe7d56",
-      "last_commit_at": "2026-12-03T00:38:53Z",
-      "commits_30d": 1620,
-      "commits_90d": 2547,
-      "pushed_at": "2026-12-03T00:59:57Z",
-      "updated_at": "2026-12-03T00:56:56Z",
+      "head_sha": "33b3a1724d2b6af8bb89c3a26058d36129cb0583",
+      "last_commit_at": "2026-12-03T03:04:37Z",
+      "commits_30d": 1654,
+      "commits_90d": 2580,
+      "pushed_at": "2026-12-03T03:54:46Z",
+      "updated_at": "2026-12-03T03:55:23Z",
       "latest_release": {
         "tagName": "skill-v4.13.1",
         "publishedAt": "2026-12-02T22:03:51Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
       "canonical_repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 157626,
-      "forks": 16614,
+      "stars": 157707,
+      "forks": 16620,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "default_branch": "main",
-      "head_sha": "5b829a25718a9156c809403bc09d259ca87e89b7",
-      "last_commit_at": "2026-12-02T16:06:36Z",
-      "commits_30d": 50,
-      "commits_90d": 92,
-      "pushed_at": "2026-12-02T16:06:37Z",
-      "updated_at": "2026-12-03T00:57:56Z",
+      "head_sha": "9ef93c0d87e466c23a5352ca0bc59f10c5fcca9f",
+      "last_commit_at": "2026-12-03T01:06:40Z",
+      "commits_30d": 51,
+      "commits_90d": 93,
+      "pushed_at": "2026-12-03T01:06:41Z",
+      "updated_at": "2026-12-03T03:55:18Z",
       "latest_release": {
         "tagName": "v2.15.0",
         "publishedAt": "2026-08-13T17:10:40Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "feimacode/open-design-agent-kit": {
@@ -318,16 +318,16 @@
       "default_branch": "main",
       "head_sha": "9be83e8eeb1aa56316d4b8910a121c8213e42bc2",
       "last_commit_at": "2026-12-02T10:51:29Z",
-      "commits_30d": 192,
+      "commits_30d": 186,
       "commits_90d": 478,
-      "pushed_at": "2026-12-02T20:28:47Z",
+      "pushed_at": "2026-12-03T03:51:03Z",
       "updated_at": "2026-12-02T22:01:10Z",
       "latest_release": {
         "tagName": "v0.5.0",
         "publishedAt": "2026-12-01T10:03:15Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "JustineBijuPaul/frontend-ai-skills": {
@@ -347,13 +347,13 @@
       "pushed_at": "2026-09-04T16:54:22Z",
       "updated_at": "2026-11-28T15:29:32Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "google-labs-code/design.md": {
       "canonical_repo": "google-labs-code/design.md",
       "url": "https://github.com/google-labs-code/design.md",
-      "stars": 29305,
+      "stars": 29318,
       "forks": 2371,
       "archived": false,
       "disabled": false,
@@ -365,20 +365,20 @@
       "commits_30d": 8,
       "commits_90d": 9,
       "pushed_at": "2026-11-18T02:55:33Z",
-      "updated_at": "2026-12-03T00:58:55Z",
+      "updated_at": "2026-12-03T03:45:51Z",
       "latest_release": {
         "tagName": "0.4.0",
         "publishedAt": "2026-07-27T21:15:16Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "VoltAgent/awesome-design-md": {
       "canonical_repo": "VoltAgent/awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
-      "stars": 131333,
-      "forks": 14442,
+      "stars": 131503,
+      "forks": 14452,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -389,16 +389,16 @@
       "commits_30d": 2,
       "commits_90d": 10,
       "pushed_at": "2026-12-02T21:06:00Z",
-      "updated_at": "2026-12-03T01:03:40Z",
+      "updated_at": "2026-12-03T03:55:42Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "google-labs-code/stitch-skills": {
       "canonical_repo": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
-      "stars": 15719,
-      "forks": 1856,
+      "stars": 15783,
+      "forks": 1834,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -409,19 +409,19 @@
       "commits_30d": 56,
       "commits_90d": 56,
       "pushed_at": "2026-12-01T18:35:50Z",
-      "updated_at": "2026-12-03T01:00:11Z",
+      "updated_at": "2026-12-03T03:52:34Z",
       "latest_release": {
         "tagName": "v1.0",
         "publishedAt": "2026-05-18T18:02:32Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "abi/screenshot-to-code": {
       "canonical_repo": "abi/screenshot-to-code",
       "url": "https://github.com/abi/screenshot-to-code",
-      "stars": 81552,
+      "stars": 81555,
       "forks": 9985,
       "archived": false,
       "disabled": false,
@@ -433,15 +433,15 @@
       "commits_30d": 4,
       "commits_90d": 6,
       "pushed_at": "2026-11-15T15:07:36Z",
-      "updated_at": "2026-12-02T23:36:37Z",
+      "updated_at": "2026-12-03T03:20:06Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "GLips/Figma-Context-MCP": {
       "canonical_repo": "GLips/Figma-Context-MCP",
       "url": "https://github.com/GLips/Figma-Context-MCP",
-      "stars": 16368,
+      "stars": 16369,
       "forks": 1302,
       "archived": false,
       "disabled": false,
@@ -453,13 +453,13 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2026-11-15T22:22:42Z",
-      "updated_at": "2026-12-02T23:12:14Z",
+      "updated_at": "2026-12-03T01:53:30Z",
       "latest_release": {
         "tagName": "v0.13.2",
         "publishedAt": "2026-06-18T16:38:25Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "grab/cursor-talk-to-figma-mcp": {
@@ -479,7 +479,7 @@
       "pushed_at": "2026-07-26T07:14:26Z",
       "updated_at": "2026-12-02T01:52:29Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "figma/mcp-server-guide": {
@@ -499,14 +499,14 @@
       "pushed_at": "2026-12-02T17:20:43Z",
       "updated_at": "2026-12-02T20:01:15Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "cathrynlavery/diagram-design": {
       "canonical_repo": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
-      "stars": 77901,
-      "forks": 5426,
+      "stars": 77990,
+      "forks": 5430,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -514,12 +514,12 @@
       "default_branch": "main",
       "head_sha": "8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6",
       "last_commit_at": "2026-12-01T23:45:53Z",
-      "commits_30d": 112,
+      "commits_30d": 106,
       "commits_90d": 386,
       "pushed_at": "2026-12-01T23:45:54Z",
-      "updated_at": "2026-12-03T01:03:47Z",
+      "updated_at": "2026-12-03T03:54:25Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "yctimlin/mcp_excalidraw": {
@@ -543,7 +543,7 @@
         "publishedAt": "2026-11-10T10:59:29Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "NoviScl/Design2Code": {
@@ -563,7 +563,7 @@
       "pushed_at": "2024-11-02T00:37:18Z",
       "updated_at": "2026-11-19T23:05:59Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "WebPAI/DesignBench": {
@@ -583,7 +583,7 @@
       "pushed_at": "2026-07-27T09:47:34Z",
       "updated_at": "2026-11-28T16:01:24Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "DAMO-NLP-SG/WebDesignAgent": {
@@ -603,13 +603,13 @@
       "pushed_at": "2024-09-20T15:49:46Z",
       "updated_at": "2026-08-18T20:20:53Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "superdesigndev/superdesign": {
       "canonical_repo": "superdesigndev/superdesign",
       "url": "https://github.com/superdesigndev/superdesign",
-      "stars": 7665,
+      "stars": 7666,
       "forks": 789,
       "archived": false,
       "disabled": false,
@@ -621,9 +621,9 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2026-06-29T04:55:32Z",
-      "updated_at": "2026-12-02T23:03:39Z",
+      "updated_at": "2026-12-03T03:30:00Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "penpot/penpot-mcp": {
@@ -643,7 +643,7 @@
       "pushed_at": "2026-03-19T12:45:10Z",
       "updated_at": "2026-12-02T13:11:48Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "samber/cc-skills": {
@@ -667,7 +667,7 @@
         "publishedAt": "2026-08-30T18:10:48Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Devesh-Shirsath/spotkit": {
@@ -687,7 +687,7 @@
       "pushed_at": "2026-10-08T10:51:44Z",
       "updated_at": "2026-12-02T22:58:34Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Moddingflow/better-design": {
@@ -711,7 +711,7 @@
         "publishedAt": "2026-10-27T11:02:10Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "arvindrk/extract-design-system": {
@@ -735,13 +735,13 @@
         "publishedAt": "2026-05-05T21:34:21Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "kaankiziltug/logo-design-skill": {
       "canonical_repo": "kaankiziltug/logo-design-skill",
       "url": "https://github.com/kaankiziltug/logo-design-skill",
-      "stars": 8385,
+      "stars": 8392,
       "forks": 654,
       "archived": false,
       "disabled": false,
@@ -753,19 +753,19 @@
       "commits_30d": 7,
       "commits_90d": 32,
       "pushed_at": "2026-11-13T16:32:36Z",
-      "updated_at": "2026-12-02T23:54:30Z",
+      "updated_at": "2026-12-03T03:52:49Z",
       "latest_release": {
         "tagName": "v1.4.5",
         "publishedAt": "2026-10-20T09:14:24Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "jakubkrehel/make-interfaces-feel-better": {
       "canonical_repo": "jakubkrehel/make-interfaces-feel-better",
       "url": "https://github.com/jakubkrehel/make-interfaces-feel-better",
-      "stars": 4446,
+      "stars": 4448,
       "forks": 198,
       "archived": false,
       "disabled": false,
@@ -777,15 +777,15 @@
       "commits_30d": 4,
       "commits_90d": 4,
       "pushed_at": "2026-12-02T00:35:13Z",
-      "updated_at": "2026-12-02T23:33:05Z",
+      "updated_at": "2026-12-03T03:02:01Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Akxan/ppt-agent-skill": {
       "canonical_repo": "Akxan/ppt-agent-skill",
       "url": "https://github.com/Akxan/ppt-agent-skill",
-      "stars": 249,
+      "stars": 250,
       "forks": 51,
       "archived": false,
       "disabled": false,
@@ -797,13 +797,13 @@
       "commits_30d": 11,
       "commits_90d": 11,
       "pushed_at": "2026-11-18T14:23:59Z",
-      "updated_at": "2026-12-03T00:43:17Z",
+      "updated_at": "2026-12-03T02:27:45Z",
       "latest_release": {
         "tagName": "v2.0.0",
         "publishedAt": "2026-11-18T14:23:59Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "bitjaru/styleseed": {
@@ -827,14 +827,14 @@
         "publishedAt": "2026-09-30T07:07:51Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     },
     "VaneAi888/vane-gpt-image-skills": {
       "canonical_repo": "VaneAi888/vane-gpt-image-skills",
       "url": "https://github.com/VaneAi888/vane-gpt-image-skills",
-      "stars": 1617,
-      "forks": 198,
+      "stars": 1627,
+      "forks": 199,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -845,9 +845,165 @@
       "commits_30d": 52,
       "commits_90d": 52,
       "pushed_at": "2026-12-02T15:39:55Z",
-      "updated_at": "2026-12-02T19:07:25Z",
+      "updated_at": "2026-12-03T03:45:53Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T01:04:11+00:00",
+      "collected_at": "2026-12-03T03:55:46+00:00",
+      "source": "https://api.github.com/graphql"
+    },
+    "Leonxlnx/taste-skill": {
+      "canonical_repo": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "stars": 124790,
+      "forks": 8453,
+      "archived": false,
+      "disabled": false,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "default_branch": "main",
+      "head_sha": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "last_commit_at": "2026-11-26T23:58:09Z",
+      "commits_30d": 31,
+      "commits_90d": 167,
+      "pushed_at": "2026-11-26T23:58:12Z",
+      "updated_at": "2026-12-03T03:55:52Z",
+      "latest_release": {
+        "tagName": "v2.5.1",
+        "publishedAt": "2026-11-07T12:34:31Z",
+        "isPrerelease": false
+      },
+      "collected_at": "2026-12-03T03:55:46+00:00",
+      "source": "https://api.github.com/graphql"
+    },
+    "tt-a1i/archify": {
+      "canonical_repo": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "stars": 102621,
+      "forks": 7016,
+      "archived": false,
+      "disabled": false,
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "default_branch": "main",
+      "head_sha": "3dccf81688933b5a019b2487c806ccf2c54e840b",
+      "last_commit_at": "2026-12-01T14:51:17Z",
+      "commits_30d": 888,
+      "commits_90d": 2845,
+      "pushed_at": "2026-12-01T15:08:30Z",
+      "updated_at": "2026-12-03T03:55:12Z",
+      "latest_release": {
+        "tagName": "v3.3.4",
+        "publishedAt": "2026-12-01T14:45:10Z",
+        "isPrerelease": false
+      },
+      "collected_at": "2026-12-03T03:55:46+00:00",
+      "source": "https://api.github.com/graphql"
+    },
+    "Nutlope/hallmark": {
+      "canonical_repo": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "stars": 65422,
+      "forks": 3642,
+      "archived": false,
+      "disabled": false,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "default_branch": "main",
+      "head_sha": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "last_commit_at": "2026-11-11T11:56:04Z",
+      "commits_30d": 26,
+      "commits_90d": 146,
+      "pushed_at": "2026-11-11T11:56:16Z",
+      "updated_at": "2026-12-03T03:55:40Z",
+      "latest_release": null,
+      "collected_at": "2026-12-03T03:55:46+00:00",
+      "source": "https://api.github.com/graphql"
+    },
+    "JCodesMore/ai-website-cloner-template": {
+      "canonical_repo": "JCodesMore/ai-website-cloner-template",
+      "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "stars": 40389,
+      "forks": 5996,
+      "archived": false,
+      "disabled": false,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "default_branch": "master",
+      "head_sha": "14085f8ba2a15b5e7f509c78dfc4017dbbfced6d",
+      "last_commit_at": "2026-11-26T03:30:52Z",
+      "commits_30d": 9,
+      "commits_90d": 21,
+      "pushed_at": "2026-12-02T07:38:14Z",
+      "updated_at": "2026-12-03T03:50:37Z",
+      "latest_release": {
+        "tagName": "v0.6.2",
+        "publishedAt": "2026-11-26T03:31:13Z",
+        "isPrerelease": false
+      },
+      "collected_at": "2026-12-03T03:55:46+00:00",
+      "source": "https://api.github.com/graphql"
+    },
+    "zarazhangrui/frontend-slides": {
+      "canonical_repo": "zarazhangrui/frontend-slides",
+      "url": "https://github.com/zarazhangrui/frontend-slides",
+      "stars": 33565,
+      "forks": 2552,
+      "archived": false,
+      "disabled": false,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "default_branch": "main",
+      "head_sha": "9906a34d640d2111f724544cbc50f7f130569ae1",
+      "last_commit_at": "2026-06-23T20:08:18Z",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "pushed_at": "2026-06-23T20:08:19Z",
+      "updated_at": "2026-12-03T03:54:59Z",
+      "latest_release": {
+        "tagName": "v2.1.0",
+        "publishedAt": "2026-05-26T18:17:56Z",
+        "isPrerelease": false
+      },
+      "collected_at": "2026-12-03T03:55:46+00:00",
+      "source": "https://api.github.com/graphql"
+    },
+    "jakubkrehel/skills": {
+      "canonical_repo": "jakubkrehel/skills",
+      "url": "https://github.com/jakubkrehel/skills",
+      "stars": 13321,
+      "forks": 534,
+      "archived": false,
+      "disabled": false,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "default_branch": "main",
+      "head_sha": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+      "last_commit_at": "2026-11-19T04:11:30Z",
+      "commits_30d": 41,
+      "commits_90d": 85,
+      "pushed_at": "2026-11-19T04:11:32Z",
+      "updated_at": "2026-12-03T03:45:07Z",
+      "latest_release": null,
+      "collected_at": "2026-12-03T03:55:46+00:00",
+      "source": "https://api.github.com/graphql"
+    },
+    "oso95/scroll-world": {
+      "canonical_repo": "oso95/scroll-world",
+      "url": "https://github.com/oso95/scroll-world",
+      "stars": 11360,
+      "forks": 1225,
+      "archived": false,
+      "disabled": false,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "default_branch": "main",
+      "head_sha": "71cc36d3bb150248ae36a2c552f9cbf88802a79c",
+      "last_commit_at": "2026-07-29T04:22:43Z",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "pushed_at": "2026-07-29T04:44:56Z",
+      "updated_at": "2026-12-03T03:52:09Z",
+      "latest_release": null,
+      "collected_at": "2026-12-03T03:55:46+00:00",
       "source": "https://api.github.com/graphql"
     }
   }

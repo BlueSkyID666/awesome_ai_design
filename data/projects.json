@@ -1148,5 +1148,331 @@
       "source": "https://github.com/VaneAi888/vane-gpt-image-skills/blob/39256f5df550354ab2248bd5ee7a76506dab9c85/LICENSE",
       "note": "仓库根 LICENSE 为 MIT；海报与预览图是作者生成的示例，复用真实片名、商标或第三方素材仍需另行授权。"
     }
+  },
+  {
+    "repo": "Leonxlnx/taste-skill",
+    "name": "Taste Skill",
+    "category": "skills",
+    "scope": "core",
+    "description": "单个 design-taste-frontend 技能（tasteskill 2.5.1）：让 coding agent 用一套设计系统做出 figma.com、x.ai 水准的公司官网，并在无头浏览器的四个断点上自查成品。",
+    "boundary": "本仓库现在只保留这一个技能，high-end-visual-design、minimalist-ui、imagegen 系列等已迁到作者其他仓库（安装名不变）；脚本需 Node 22+ 与本机 Chrome/Edge/Chromium，可选 ffmpeg 用于 WebP 与手机版裁切；不安装依赖、不需 API key，内置 Wikimedia Commons 照片可离线使用，另取照片或图标要联网；「figma.com / x.ai 水准」是作者自述目标，非第三方评测；README 顶部含赞助商与作者桌面产品 TasteCode 推广，并声明没有官方代币。",
+    "baseline": false,
+    "reviewed_at": "2026-12-03",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 74,
+        "url": "https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L74",
+        "note": "官方 README 的技能定位与目标水准；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 99,
+        "url": "https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L99",
+        "note": "官方 README 的 Node/浏览器/ffmpeg 依赖与照片来源；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 144,
+        "url": "https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L144",
+        "note": "官方 README 的四断点无头浏览器检查；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 167,
+        "url": "https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L167",
+        "note": "官方 README 说明其余技能已迁出本仓库；非实机测试"
+      }
+    ],
+    "evidence_commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT（Copyright 2026 Leonxlnx）；内置与抓取的 Wikimedia Commons 照片按各自许可与署名要求核验，迁出的技能仓库与 TasteCode 桌面版各自授权。"
+    }
+  },
+  {
+    "repo": "tt-a1i/archify",
+    "name": "Archify",
+    "category": "diagrams",
+    "scope": "core",
+    "description": "把想法、问题或代码库变成可交互 HTML 图：10 种图型、4 种一页式答案、架构诊断与带 1080p 视频的故事讲解，产物是自包含 HTML。",
+    "boundary": "产物 HTML 可离线打开、查看者无需安装 Archify，但外链网站与地图仍需网络；技能会 GET 固定 manifest 做可选更新提醒（成功检查约 24 小时一次，只暴露普通 HTTP 元数据，不下载也不安装更新）；README 含 PackyCode、Infistar 等 API 转售赞助商；许可现为 Apache-2.0，转换前提交的 MIT 授权继续有效（NOTICE、LICENSE-MIT），DeepSeek Harness 适配器仍为 MIT；软件许可不授予 Archify 商标使用权，也不改变你创作内容的归属。",
+    "baseline": false,
+    "reviewed_at": "2026-12-03",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 13,
+        "url": "https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L13",
+        "note": "官方 README 的「描述给 agent 即产出可交互 HTML」定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 15,
+        "url": "https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L15",
+        "note": "官方 README 的 10 图型、4 种一页答案、架构诊断与 1080p 故事视频；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 212,
+        "url": "https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L212",
+        "note": "官方 README 的自包含 HTML 产物与外链依赖；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 296,
+        "url": "https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L296",
+        "note": "官方 README 的更新检查网络行为与频率；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 567,
+        "url": "https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L567",
+        "note": "官方 README 的历史 MIT 授权、第三方许可与商标边界；非实机测试"
+      }
+    ],
+    "evidence_commit": "3dccf81688933b5a019b2487c806ccf2c54e840b",
+    "license_review": {
+      "status": "custom",
+      "label": "Apache-2.0 + 历史 MIT 授权、DeepSeek Harness 适配器 MIT",
+      "source": "https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/NOTICE",
+      "note": "当前 LICENSE 为 Apache-2.0；NOTICE 说明转换前提交 82c7e0f089a02a4d514714adf37dc2061682da5f 之前收到的 MIT 贡献与已发布版本保留原条款（LICENSE-MIT），单独版本化的 DeepSeek Harness 适配器仍为 MIT，第三方组件各自许可；再分发需保留 NOTICE 与相应许可文本。"
+    }
+  },
+  {
+    "repo": "Nutlope/hallmark",
+    "name": "Hallmark",
+    "category": "skills",
+    "scope": "core",
+    "description": "Together AI 出品的反 AI 味设计技能：从 50 套材料化主题里发三套、按页面业务目标搭结构，用 Floor/Reflex 分级闸门卡住对比度、焦点、减弱动效、编造事实与手机端破版。",
+    "boundary": "需 Node 18+，浏览器检查（sloplint --render、截图）依赖本机浏览器；755 张照片只是 Wikimedia Commons 链接清单、仓库不含图片文件，每张按各自许可与署名使用；/hallmark redesign 会重写系统与布局（可要求 keep the layout 或 polish 只修细节），/hallmark audit 只报告不改；主题数量与「不像 AI」的效果为作者自述，未做第三方评测。",
+    "baseline": false,
+    "reviewed_at": "2026-12-03",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 3,
+        "url": "https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/README.md#L3",
+        "note": "官方 README 的跨 agent 反 AI 味设计技能定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 15,
+        "url": "https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/README.md#L15",
+        "note": "官方 README 的 Floor/Reflex 闸门分级；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 23,
+        "url": "https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/README.md#L23",
+        "note": "官方 README 的 755 张开放许可照片与页面署名；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 91,
+        "url": "https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/README.md#L91",
+        "note": "官方 README 的 Node 18+ 与浏览器检查依赖；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 114,
+        "url": "https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/README.md#L114",
+        "note": "官方 README 的照片清单只存链接、各自许可；非实机测试"
+      }
+    ],
+    "evidence_commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT；photos.json 只列 Wikimedia Commons 托管照片的链接、不含图片文件，每张照片保留各自许可与署名要求。"
+    }
+  },
+  {
+    "repo": "JCodesMore/ai-website-cloner-template",
+    "name": "AI Website Cloner Template",
+    "category": "bridges",
+    "scope": "core",
+    "description": "给 coding agent 一个网址，按 Map→Observe→Build→Compare 四步把站点复刻成可编辑的 Next.js 16 + shadcn/ui + Tailwind v4 代码。",
+    "boundary": "需 Node 24+ 与开启浏览器访问的 agent，作者推荐 Claude Code + Opus 5.5；README 的 Not Intended For 明确禁止钓鱼与冒充、把他人设计据为己有、违反站点服务条款，logo、品牌资产与原创文案仍属原主，克隆前需自行确认授权与 ToS；README 顶部为 Swiftproxy 住宅代理赞助商；MIT 只覆盖模板与技能代码，不授予被克隆站点的任何权利。",
+    "baseline": false,
+    "reviewed_at": "2026-12-03",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 7,
+        "url": "https://github.com/JCodesMore/ai-website-cloner-template/blob/14085f8ba2a15b5e7f509c78dfc4017dbbfced6d/README.md#L7",
+        "note": "官方 README 的「给 URL 复刻成 Next.js 应用」定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 77,
+        "url": "https://github.com/JCodesMore/ai-website-cloner-template/blob/14085f8ba2a15b5e7f509c78dfc4017dbbfced6d/README.md#L77",
+        "note": "官方 README 的 Node 24+ 前置要求；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 89,
+        "url": "https://github.com/JCodesMore/ai-website-cloner-template/blob/14085f8ba2a15b5e7f509c78dfc4017dbbfced6d/README.md#L89",
+        "note": "官方 README 的四步克隆流程；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 106,
+        "url": "https://github.com/JCodesMore/ai-website-cloner-template/blob/14085f8ba2a15b5e7f509c78dfc4017dbbfced6d/README.md#L106",
+        "note": "官方 README 的禁止用途清单（钓鱼、冒充、违法）；非实机测试"
+      }
+    ],
+    "evidence_commit": "14085f8ba2a15b5e7f509c78dfc4017dbbfced6d",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/JCodesMore/ai-website-cloner-template/blob/14085f8ba2a15b5e7f509c78dfc4017dbbfced6d/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT，仅覆盖模板与 clone-website 技能代码；被克隆站点的商标、素材、文案与服务条款不在授权范围，README 明确禁止钓鱼、冒充与违反 ToS 的用途。"
+    }
+  },
+  {
+    "repo": "zarazhangrui/frontend-slides",
+    "name": "Frontend Slides",
+    "category": "presentations",
+    "scope": "core",
+    "description": "用 coding agent 做 HTML 演示：单文件内联 CSS/JS、零依赖，先给三张风格预览再定稿，可把 PPTX 转成网页，并附 PDF 导出脚本。",
+    "boundary": "默认固定 16:9；PPT 转换需 Python 与 python-pptx，PDF 导出用 Playwright 逐页 1920×1080 截图合成（必要时自动安装），动画不会被捕获；Bold 模板包来自作者另一仓库 beautiful-html-templates、按需渐进加载，其素材与许可需另行核验；仓库最后提交 2026-06-23，维护活跃度低于同分类其他条目。",
+    "baseline": false,
+    "reviewed_at": "2026-12-03",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 3,
+        "url": "https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/README.md#L3",
+        "note": "官方 README 的 HTML 演示与 PPT 转换定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 25,
+        "url": "https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/README.md#L25",
+        "note": "官方 README 的单文件零依赖产物；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 27,
+        "url": "https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/README.md#L27",
+        "note": "官方 README 的 PPT 转网页保留图片与内容；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 578,
+        "url": "https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/README.md#L578",
+        "note": "官方 README 的 Playwright 截图导出 PDF 与动画不保留；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 586,
+        "url": "https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/README.md#L586",
+        "note": "官方 README 的 PDF 导出 Node/Playwright 依赖；非实机测试"
+      }
+    ],
+    "evidence_commit": "9906a34d640d2111f724544cbc50f7f130569ae1",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT；可选 Bold 模板包指向作者另一仓库 beautiful-html-templates，其模板、字体与截图素材按该仓库条款另行核验。"
+    }
+  },
+  {
+    "repo": "jakubkrehel/skills",
+    "name": "Jakub Krehel Skills",
+    "category": "skills",
+    "scope": "core",
+    "description": "16 个界面工程技能合集：better-interface/ui/motion/typography/colors/accessibility/layout/writing 审查与修订，interface-review 查分支与 PR，break/state-machine/variant 压测与变体，build-design 从 Figma 或设计图实现。",
+    "boundary": "同作者的单技能仓库 make-interfaces-feel-better 已单独收录，两者主题重叠但安装名不同；afk 会在你离开时自行找改进并在分支上实现，upskill 会研究项目与历史 agent 会话来提议技能、hook 与自动化，启用前需确认改动范围与数据边界；技能只给规则与流程，实际效果仍要在真实浏览器、键盘与辅助技术下验证。",
+    "baseline": false,
+    "reviewed_at": "2026-12-03",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 7,
+        "url": "https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L7",
+        "note": "官方 README 的界面技能合集定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 19,
+        "url": "https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L19",
+        "note": "官方 README 的 better-interface 多维审查；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 30,
+        "url": "https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L30",
+        "note": "官方 README 的 build-design 从 Figma 或设计图实现；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 33,
+        "url": "https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L33",
+        "note": "官方 README 的 afk 自主改动行为；非实机测试"
+      }
+    ],
+    "evidence_commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT；技能引用的外部资源、字体与示例素材，以及作者其他仓库的技能各自授权。"
+    }
+  },
+  {
+    "repo": "oso95/scroll-world",
+    "name": "Scroll World",
+    "category": "skills",
+    "scope": "core",
+    "description": "把任意品牌做成滚动驱动的「飞越世界」落地页：AI 生成等距场景静帧与镜头飞行视频，按帧对齐拼成一条无缝长镜头，滚动只驱动时间轴。",
+    "boundary": "素材生成要花钱且依赖外部服务：默认 Monid CLI（需 API key 与余额，Seedance 2.0 按片段计费，6 场景 1080p 链约 $27），Higgsfield CLI 负责静帧与回退计费，另需 ffmpeg/ffprobe 与 Python+Pillow，可选 Codex CLI 走 ChatGPT 订阅出图；手机版会再渲一条 9:16 链、视频生成量翻倍；生成的 mp4/webp 不在仓库内；仓库最后提交 2026-07-29，Monid 端点与价格由技能每次构建时重新校验，实际成本以服务商为准。",
+    "baseline": false,
+    "reviewed_at": "2026-12-03",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 7,
+        "url": "https://github.com/oso95/scroll-world/blob/71cc36d3bb150248ae36a2c552f9cbf88802a79c/README.md#L7",
+        "note": "官方 README 的滚动飞越落地页技能定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 49,
+        "url": "https://github.com/oso95/scroll-world/blob/71cc36d3bb150248ae36a2c552f9cbf88802a79c/README.md#L49",
+        "note": "官方 README 的 Monid 密钥与按片段计费依赖；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 63,
+        "url": "https://github.com/oso95/scroll-world/blob/71cc36d3bb150248ae36a2c552f9cbf88802a79c/README.md#L63",
+        "note": "官方 README 的 6 场景 1080p 约 $27 成本估算与核验日期；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 116,
+        "url": "https://github.com/oso95/scroll-world/blob/71cc36d3bb150248ae36a2c552f9cbf88802a79c/README.md#L116",
+        "note": "官方 README 说明生成素材不随仓库分发；非实机测试"
+      }
+    ],
+    "evidence_commit": "71cc36d3bb150248ae36a2c552f9cbf88802a79c",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/oso95/scroll-world/blob/71cc36d3bb150248ae36a2c552f9cbf88802a79c/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT，覆盖技能、提示词与 scrub 引擎代码；Monid、Higgsfield、Seedance、Kling、GPT Image 等服务与模型的使用条款、生成素材的可发布性各自另计。"
+    }
   }
 ]

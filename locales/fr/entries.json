@@ -240,5 +240,54 @@
     "boundary": "La sortie est des affiches, couvertures et visuels pour les réseaux en pixels, pas des interfaces ni du vectoriel ; l'image réelle dépend des outils de génération ou d'édition fournis par l'environnement, le dépôt n'embarquant aucun appel d'API lui-même ; l'animation GIF, le texte dans l'image et les fonds transparents dépendent des médias sources et des outils disponibles ; SKILL.md interdit d'inventer dates de sortie, lauriers, notes, marques du studio ou soutiens ; les 36 compositions et les aperçus chinois et anglais sont la vitrine de l'auteur, sans évaluation tierce.",
     "license_label": "MIT",
     "license_note": "La LICENSE racine est MIT ; les aperçus d'affiches sont des échantillons générés par l'auteur, tandis que réutiliser de vrais titres, marques ou médias tiers demande une autorisation séparée."
+  },
+  "Leonxlnx/taste-skill": {
+    "name": "Taste Skill",
+    "description": "Un seul skill, design-taste-frontend (tasteskill 2.5.1) : il fait construire aux coding agents des sites d'entreprise au niveau de figma.com et x.ai à partir d'un système de design unique, puis vérifie le rendu dans Chrome headless sur quatre breakpoints.",
+    "boundary": "Ce dépôt ne contient plus que ce skill ; high-end-visual-design, minimalist-ui et la famille imagegen ont déménagé dans d'autres dépôts de l'auteur sous les mêmes noms d'installation. Les scripts exigent Node 22+ et un Chrome, Edge ou Chromium local, avec ffmpeg optionnel pour le WebP et le recadrage mobile ; rien n'est installé et aucune clé d'API n'est requise, les photos Wikimedia Commons fournies fonctionnent hors ligne tandis que récupérer d'autres photos ou icônes passe par le réseau. Le niveau figma.com / x.ai est l'objectif de l'auteur, pas un benchmark tiers, et le README porte des sponsors, la promotion de son application de bureau TasteCode et un avis d'absence de token officiel.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE racine est MIT (Copyright 2026 Leonxlnx) ; les photographies Wikimedia Commons fournies ou récupérées gardent leurs licences et obligations d'attribution, et les dépôts de skills déplacés comme l'application TasteCode ont leurs propres licences."
+  },
+  "tt-a1i/archify": {
+    "name": "Archify",
+    "description": "Transforme une idée, une question ou une base de code en visuels HTML interactifs : 10 types de diagrammes, réponses d'une page en 4 styles, diagnostic d'architecture et parcours narrés avec vidéo 1080p, livrés comme un fichier HTML autonome.",
+    "boundary": "Le HTML s'ouvre hors ligne et le destinataire n'a pas besoin d'installer Archify, mais les liens vers des sites externes et des cartes demandent du réseau. Le skill peut faire un GET sur un manifeste fixe pour un rappel de mise à jour optionnel (environ toutes les 24 heures après un contrôle réussi, en n'exposant que des métadonnées HTTP ordinaires, sans rien télécharger ni installer). Le README porte des sponsors revendeurs d'API comme PackyCode et Infistar. La licence est désormais Apache-2.0 tandis que les concessions MIT historiques restent en vigueur (NOTICE, LICENSE-MIT) et l'adaptateur DeepSeek Harness reste MIT ; la licence ne donne aucun droit sur les marques Archify et ne change pas la propriété de vos contenus.",
+    "license_label": "Apache-2.0 + concessions MIT historiques, adaptateur DeepSeek Harness MIT",
+    "license_note": "La LICENSE actuelle est Apache-2.0 ; NOTICE conserve les conditions MIT pour les contributions reçues avant le commit 82c7e0f089a02a4d514714adf37dc2061682da5f et pour les versions déjà publiées (LICENSE-MIT), l'adaptateur DeepSeek Harness versionné à part reste MIT et les composants tiers gardent leurs licences, la redistribution devant conserver NOTICE et les textes correspondants."
+  },
+  "Nutlope/hallmark": {
+    "name": "Hallmark",
+    "description": "Skill de design anti-AI-slop signé Together AI : il distribue trois des cinquante thèmes-matières, construit la page selon ce que le produit doit faire et applique des garde-fous par niveaux (Floor et Reflex) sur le contraste, le focus, le mouvement réduit, les faits inventés et les mises en page mobiles cassées.",
+    "boundary": "Node 18 ou plus est requis, et les vérifications navigateur (sloplint --render, captures) demandent un navigateur local. Les 755 photographies sont une liste de liens Wikimedia Commons, pas des fichiers image dans le dépôt, et chacune garde sa licence et son crédit. /hallmark redesign réécrit le système et la mise en page (dites keep the layout pour un restylage ou polish pour les seuls détails) tandis que /hallmark audit ne fait que rapporter. Le nombre de thèmes et l'affirmation « ne fait pas IA » sont ceux de l'auteur, sans évaluation tierce.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE racine est MIT ; photos.json ne liste que des liens vers des photographies hébergées sur Wikimedia Commons et ne contient aucun fichier image, chaque photo gardant donc sa licence et son attribution."
+  },
+  "JCodesMore/ai-website-cloner-template": {
+    "name": "AI Website Cloner Template",
+    "description": "Donnez une URL à votre coding agent et il recrée le site en code éditable Next.js 16, shadcn/ui et Tailwind v4 en quatre étapes : cartographier, observer, construire, comparer.",
+    "boundary": "Node 24+ et un agent avec accès navigateur sont requis ; l'auteur recommande Claude Code avec Opus 5.5. La section Not Intended For du README exclut l'hameçonnage et l'usurpation, le fait de présenter le design d'autrui comme le sien et la violation des conditions de service du site ; logos, actifs de marque et textes originaux restent à leurs propriétaires, l'autorisation et la vérification des CGU vous incombent donc avant de cloner. Le README est sponsorisé par les proxys résidentiels Swiftproxy, et MIT ne couvre que le gabarit et le code du skill, jamais des droits sur le site cloné.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE racine est MIT et ne couvre que le gabarit et le skill clone-website ; marques, actifs, textes et conditions de service du site cloné restent hors de cette concession, et le README interdit explicitement hameçonnage, usurpation et violations de CGU."
+  },
+  "zarazhangrui/frontend-slides": {
+    "name": "Frontend Slides",
+    "description": "Skill de coding agent pour des présentations HTML : fichiers uniques avec CSS et JS en ligne et zéro dépendance, trois aperçus de style avant de construire le deck, conversion PowerPoint vers le web et script d'export PDF.",
+    "boundary": "Les decks sont en 16:9 fixe. La conversion PPT demande Python avec python-pptx, et l'export PDF utilise Playwright pour capturer chaque diapositive en 1920x1080 puis les assembler (Playwright s'installant automatiquement si besoin), les animations ne sont donc pas capturées. Le pack Bold optionnel vient d'un autre dépôt de l'auteur, beautiful-html-templates, et se charge progressivement ; ses gabarits et médias demandent une vérification de licence séparée. Le dernier commit date du 2026-06-23, la maintenance est donc plus calme que celle des autres entrées de la catégorie.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE racine est MIT ; le pack Bold optionnel renvoie au dépôt beautiful-html-templates de l'auteur, dont les gabarits, polices et captures suivent les conditions de ce dépôt."
+  },
+  "jakubkrehel/skills": {
+    "name": "Jakub Krehel Skills",
+    "description": "Seize skills d'ingénierie d'interface : better-interface, better-ui, better-motion, better-typography, better-colors, better-accessibility, better-layout et better-writing relisent et corrigent les écrans, interface-review examine branches et pull requests, break, state-machine et variant stressent les composants, et build-design implémente depuis un fichier Figma ou une image de design.",
+    "boundary": "Le dépôt mono-skill du même auteur, make-interfaces-feel-better, est catalogué séparément ; les sujets se recoupent mais les noms d'installation diffèrent. afk continue de travailler pendant votre absence, cherchant des améliorations et les construisant sur une branche, et upskill étudie le projet et vos sessions d'agent passées pour proposer skills, hooks et automatisations : confirmez le périmètre des changements et les limites de données avant de les activer. Les skills fournissent règles et processus ; les résultats restent à vérifier dans de vrais navigateurs, au clavier et avec les technologies d'assistance.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE racine est MIT ; les ressources externes, polices et médias d'exemple cités par les skills, ainsi que les autres dépôts de skills de l'auteur, ont leurs propres licences."
+  },
+  "oso95/scroll-world": {
+    "name": "Scroll World",
+    "description": "Transforme n'importe quelle marque en landing page de survol pilotée par le défilement : des plans fixes isométriques et des clips de vol de caméra générés par IA sont verrouillés image à image en un seul plan-séquence sans coupe, le scroll ne faisant qu'avancer la timeline.",
+    "boundary": "La génération des médias coûte de l'argent et dépend de services externes : le CLI Monid par défaut (clé d'API et solde, Seedance 2.0 facturé au clip, environ 27 USD pour une chaîne de six scènes en 1080p), le CLI Higgsfield pour les images fixes et comme facturation de secours, plus ffmpeg/ffprobe et Python avec Pillow, le CLI Codex étant optionnel pour les fixes via un abonnement ChatGPT. L'option mobile rend une seconde chaîne 9:16 et double les générations vidéo. Les mp4/webp générés ne sont pas livrés dans le dépôt. Le dernier commit date du 2026-07-29 et le skill revérifie l'endpoint et les tarifs Monid à chaque build, le coût réel dépendant donc du fournisseur.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE racine est MIT et couvre le skill, les prompts et le moteur de scrub ; les services et modèles Monid, Higgsfield, Seedance, Kling et GPT Image ont leurs propres conditions, et la publiabilité des médias générés se vérifie séparément."
   }
 }

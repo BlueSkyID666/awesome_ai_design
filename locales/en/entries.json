@@ -240,5 +240,54 @@
     "boundary": "The output is raster posters, covers and social images, not interfaces or vector work; the actual image depends on whichever generation or editing tools the host environment provides, since the repository ships no API calls of its own; GIF motion, in-image text and transparent backgrounds depend on the source material and available tools; SKILL.md forbids inventing release dates, laurels, scores, studio trademarks or endorsements; the 36 layouts and the Chinese and English previews are the author's own showcase, with no third-party evaluation.",
     "license_label": "MIT",
     "license_note": "Repo root LICENSE is MIT; the poster previews are author-generated samples, while reusing real titles, trademarks or third-party material still needs separate permission."
+  },
+  "Leonxlnx/taste-skill": {
+    "name": "Taste Skill",
+    "description": "One skill, design-taste-frontend (tasteskill 2.5.1): it makes coding agents build company sites at the figma.com and x.ai level from a single design system, then checks the result in headless Chrome at four breakpoints.",
+    "boundary": "This repo now holds only that skill; high-end-visual-design, minimalist-ui and the imagegen family moved to the author's other repositories under the same install names. Scripts need Node 22+ and a local Chrome, Edge or Chromium, with optional ffmpeg for WebP output and the phone crop; nothing is installed and no API keys are needed, bundled Wikimedia Commons photos work offline while fetching more photos or icons uses the network. The figma.com / x.ai bar is the author's own goal, not a third-party benchmark, and the README carries sponsors plus promotion for the author's TasteCode desktop app and a no-official-token notice.",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE is MIT (Copyright 2026 Leonxlnx); bundled and fetched Wikimedia Commons photographs keep their own licences and attribution requirements, and the moved skill repos and the TasteCode app are licensed separately."
+  },
+  "tt-a1i/archify": {
+    "name": "Archify",
+    "description": "Turns an idea, a question or a codebase into interactive HTML visuals: 10 diagram types, one-page answers in 4 styles, architecture diagnosis and story walkthroughs with 1080p video, delivered as a self-contained HTML file.",
+    "boundary": "The HTML opens offline and viewers need no Archify install, but external sites and map links still need network access. The skill may GET a fixed manifest for an optional update reminder (roughly every 24 hours after a successful check, exposing only ordinary HTTP metadata, never downloading or installing updates). The README carries API-reseller sponsors such as PackyCode and Infistar. Licensing is now Apache-2.0 while historical MIT grants stay in force (NOTICE, LICENSE-MIT) and the DeepSeek Harness adapter remains MIT; the software licence grants no rights to Archify trademarks and does not change ownership of your authored content.",
+    "license_label": "Apache-2.0 + historical MIT grants, DeepSeek Harness adapter MIT",
+    "license_note": "The current LICENSE is Apache-2.0; NOTICE keeps the MIT terms for contributions received before commit 82c7e0f089a02a4d514714adf37dc2061682da5f and for already published releases (LICENSE-MIT), the separately versioned DeepSeek Harness adapter stays MIT and third-party components keep their own licences, so redistribution must retain NOTICE and the matching licence texts."
+  },
+  "Nutlope/hallmark": {
+    "name": "Hallmark",
+    "description": "An anti-AI-slop design skill from Together AI: it deals three of fifty material themes, builds the page around what the product must do, and enforces tiered Floor and Reflex gates on contrast, focus, reduced motion, invented facts and broken phone layouts.",
+    "boundary": "Needs Node 18 or later, and the browser checks (sloplint --render, screenshots) need a local browser. The 755 photographs are a list of Wikimedia Commons links, not image files in the repo, and each keeps its own licence and credit. /hallmark redesign rewrites the system and layout (say keep the layout for a restyle or polish for the tells only) while /hallmark audit only reports. The theme count and the does-not-look-AI claim are the author's own, with no third-party evaluation.",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE is MIT; photos.json only lists links to photographs hosted on Wikimedia Commons and holds no image files, so each photograph keeps its own licence and attribution."
+  },
+  "JCodesMore/ai-website-cloner-template": {
+    "name": "AI Website Cloner Template",
+    "description": "Give a coding agent a URL and it recreates the site as editable Next.js 16, shadcn/ui and Tailwind v4 code through four steps: map, observe, build, compare.",
+    "boundary": "Needs Node 24+ and an agent with browser access; the author recommends Claude Code with Opus 5.5. The README's Not Intended For section rules out phishing and impersonation, passing off someone else's design as your own, and violating site terms of service; logos, brand assets and original copy stay with their owners, so clearance and ToS checks are on you before cloning. The README is sponsored by Swiftproxy residential proxies, and MIT covers only the template and skill code, never rights to the cloned site.",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE is MIT and covers the template and the clone-website skill only; trademarks, assets, copy and terms of service of the cloned site are outside that grant, and the README explicitly forbids phishing, impersonation and ToS violations."
+  },
+  "zarazhangrui/frontend-slides": {
+    "name": "Frontend Slides",
+    "description": "A coding-agent skill for HTML presentations: single files with inline CSS and JS and zero dependencies, three visual style previews before the deck is built, PowerPoint-to-web conversion and a PDF export script.",
+    "boundary": "Decks are fixed 16:9. PPT conversion needs Python with python-pptx, and PDF export uses Playwright to screenshot each slide at 1920x1080 and combine them (installing Playwright automatically when needed), so animations are not captured. The optional Bold template pack comes from the author's other repository beautiful-html-templates and loads progressively; its templates and media need separate licence checks. The last commit is 2026-06-23, so maintenance is quieter than others in this category.",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE is MIT; the optional Bold pack points at the author's beautiful-html-templates repository, whose templates, fonts and screenshots follow that repository's terms."
+  },
+  "jakubkrehel/skills": {
+    "name": "Jakub Krehel Skills",
+    "description": "Sixteen interface-engineering skills: better-interface, better-ui, better-motion, better-typography, better-colors, better-accessibility, better-layout and better-writing review and fix screens, interface-review checks branches and pull requests, break, state-machine and variant stress-test components, and build-design implements from a Figma file or design image.",
+    "boundary": "The same author's single-skill repo make-interfaces-feel-better is catalogued separately; the topics overlap but the install names differ. afk keeps working while you are away, finding improvements and building them on a branch, and upskill studies the project and your past agent sessions to propose skills, hooks and automations, so confirm the change scope and data boundaries before enabling them. The skills supply rules and process; results still need verification in real browsers, with keyboards and assistive technology.",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE is MIT; external resources, fonts and sample media referenced by the skills, and the author's other skill repositories, are licensed separately."
+  },
+  "oso95/scroll-world": {
+    "name": "Scroll World",
+    "description": "Turns any brand into a scroll-scrubbed fly-through landing page: AI-generated isometric scene stills and camera-flight clips are frame-locked into one seamless long take, and scrolling only drives the timeline.",
+    "boundary": "Asset generation costs money and depends on external services: the Monid CLI by default (API key and balance, Seedance 2.0 billed per clip, about $27 for a six-scene 1080p chain), the Higgsfield CLI for stills and as fallback biller, plus ffmpeg/ffprobe and Python with Pillow, with the Codex CLI optional for stills on a ChatGPT subscription. The mobile option renders a second 9:16 chain and doubles video generations. Generated mp4/webp assets are not shipped in the repo. The last commit is 2026-07-29, and the skill re-checks the Monid endpoint and pricing on every build, so real cost follows the provider.",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE is MIT and covers the skill, prompts and scrub engine; the Monid, Higgsfield, Seedance, Kling and GPT Image services and models carry their own terms, and publishability of generated assets must be checked separately."
   }
 }

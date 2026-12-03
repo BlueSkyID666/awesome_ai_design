@@ -9,7 +9,7 @@
 
 - श्रेणी: डिज़ाइन Agent और प्रोटोटाइप वर्कबेंच; मुख्य उम्मीदवार।
 - लागू सीमा: लोकल वर्कफ़्लो, होस्टेड Cloud और Go प्लान अलग-अलग देखें; मॉडल, टेम्पलेट और ब्रांड सामग्री के नियम अलग हैं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 53 कमिट, 90 दिन में 369 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 54 कमिट, 90 दिन में 367 कमिट।
 - लाइसेंस: [Apache-2.0](https://github.com/nexu-io/open-design/blob/23812a9d081945704e5e1cdd63b41f653c208d9a/LICENSE); खुला लाइसेंस सत्यापित। रिपॉज़िटरी की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी सामग्री, फ़ॉन्ट, डेटा और होस्टेड सेवाएँ कोड लाइसेंस से स्वतः अनुमति नहीं पातीं।
 - फ़ंक्शन सत्यापन: 2026-11-18; [स्रोत1](https://github.com/nexu-io/open-design/blob/23812a9d081945704e5e1cdd63b41f653c208d9a/README.md#L30) · [स्रोत2](https://github.com/nexu-io/open-design/blob/23812a9d081945704e5e1cdd63b41f653c208d9a/README.md#L105)।
 
@@ -59,7 +59,7 @@ libfx पर आधारित हल्का डिज़ाइन Agent, ज
 
 - श्रेणी: संपादन-योग्य कैनवास और वेक्टर डिज़ाइन; मुख्य उम्मीदवार।
 - लागू सीमा: एडिटर स्वतंत्र रूप से इस्तेमाल हो सकता है; MCP एक इंटीग्रेशन क्षमता है, अंदरूनी जनरेशन मॉडल नहीं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 678 कमिट, 90 दिन में 1634 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 677 कमिट, 90 दिन में 1634 कमिट।
 - लाइसेंस: [MPL-2.0](https://github.com/penpot/penpot/blob/14abaf93f4ec220970b07e85e915446e7a11150d/LICENSE); खुला लाइसेंस सत्यापित। रिपॉज़िटरी की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी सामग्री, फ़ॉन्ट, डेटा और होस्टेड सेवाएँ कोड लाइसेंस से स्वतः अनुमति नहीं पातीं।
 - फ़ंक्शन सत्यापन: 2026-11-18; [स्रोत1](https://github.com/penpot/penpot/blob/14abaf93f4ec220970b07e85e915446e7a11150d/README.md#L47)।
 
@@ -69,7 +69,7 @@ AI, CLI और MCP वाला प्रोग्रामेबल डिज�
 
 - श्रेणी: संपादन-योग्य कैनवास और वेक्टर डिज़ाइन; मुख्य उम्मीदवार।
 - लागू सीमा: अभी विकास में है; विशेष नोड्स, फ़ॉन्ट और फ़ाइल राउंड-ट्रिप की फ़िडेलिटी असली फ़ाइलों पर जाँचनी होगी; यह ZSeven-W के उसी नाम की रिपॉज़िटरी से अलग है।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 733 कमिट, 90 दिन में 1630 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 743 कमिट, 90 दिन में 1640 कमिट।
 - लाइसेंस: [MIT](https://github.com/open-pencil/open-pencil/blob/82e3d6ad5e94a6017c1b55f4fc61c58803063644/LICENSE); खुला लाइसेंस सत्यापित। रिपॉज़िटरी की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी सामग्री, फ़ॉन्ट, डेटा और होस्टेड सेवाएँ कोड लाइसेंस से स्वतः अनुमति नहीं पातीं।
 - फ़ंक्शन सत्यापन: 2026-11-18; [स्रोत1](https://github.com/open-pencil/open-pencil/blob/82e3d6ad5e94a6017c1b55f4fc61c58803063644/README.md#L9)।
 
@@ -79,7 +79,7 @@ AI, CLI और MCP वाला प्रोग्रामेबल डिज�
 
 - श्रेणी: संपादन-योग्य कैनवास और वेक्टर डिज़ाइन; मुख्य उम्मीदवार।
 - लागू सीमा: मॉडल इंटीग्रेशन और फ़्रेमवर्क एक्सपोर्ट अलग-अलग जाँचने होंगे; यह स्वतंत्र रिपॉज़िटरी है, open-pencil के साथ मीट्रिक मिलाकर नहीं गिने जाते।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 208 कमिट, 90 दिन में 825 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 208 कमिट, 90 दिन में 824 कमिट।
 - लाइसेंस: [MIT](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/LICENSE); खुला लाइसेंस सत्यापित। रिपॉज़िटरी की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी सामग्री, फ़ॉन्ट, डेटा और होस्टेड सेवाएँ कोड लाइसेंस से स्वतः अनुमति नहीं पातीं।
 - फ़ंक्शन सत्यापन: 2026-11-18; [स्रोत1](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/README.md#L44)।
 
@@ -89,7 +89,7 @@ AI, CLI और MCP वाला प्रोग्रामेबल डिज�
 
 - श्रेणी: संपादन-योग्य कैनवास और वेक्टर डिज़ाइन; मुख्य उम्मीदवार।
 - लागू सीमा: अपना मॉडल नहीं आता; कोड लाइसेंस रिपॉज़िटरी की कुछ ब्रांड, फ़ॉन्ट और थर्ड-पार्टी संपत्तियों को कवर नहीं करता।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 78 कमिट, 90 दिन में 78 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 80 कमिट, 90 दिन में 80 कमिट।
 - लाइसेंस: [Apache-2.0](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/LICENSE); खुला लाइसेंस सत्यापित। Apache-2.0 सोर्स कोड पर लागू होता है, पर README और NOTICE बताते हैं कि कुछ फ़ॉन्ट, लोगो और इमेज कोड अनुमति के दायरे में नहीं हैं।
 - फ़ंक्शन सत्यापन: 2026-11-18; [स्रोत1](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/README.md#L45) · [स्रोत2](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/README.md#L148)।
 
@@ -109,9 +109,19 @@ coding agent के लिए डिज़ाइन शब्दावली, �
 
 - श्रेणी: फ्रंटएंड डिज़ाइन, मोशन और समीक्षा Skills; मुख्य उम्मीदवार।
 - लागू सीमा: Skill मार्गदर्शन और जाँच, मैन्युअल डिज़ाइन रिव्यू या एक्सेसिबिलिटी सर्टिफ़िकेशन के बराबर नहीं है।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 1620 कमिट, 90 दिन में 2547 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 1654 कमिट, 90 दिन में 2580 कमिट।
 - लाइसेंस: [Apache-2.0](https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/LICENSE); खुला लाइसेंस सत्यापित। रिपॉज़िटरी की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी सामग्री, फ़ॉन्ट, डेटा और होस्टेड सेवाएँ कोड लाइसेंस से स्वतः अनुमति नहीं पातीं।
 - फ़ंक्शन सत्यापन: 2026-11-18; [स्रोत1](https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/README.md#L3)।
+
+## [Taste Skill](https://github.com/Leonxlnx/taste-skill)
+
+एक ही skill, design-taste-frontend (tasteskill 2.5.1): coding agent को एक design system से figma.com और x.ai स्तर की कंपनी-साइट बनवाती है, फिर headless Chrome में चार breakpoints पर नतीजा जाँचती है।
+
+- श्रेणी: फ्रंटएंड डिज़ाइन, मोशन और समीक्षा Skills; मुख्य उम्मीदवार।
+- लागू सीमा: इस रिपॉज़िटरी में अब यही skill है; high-end-visual-design, minimalist-ui और imagegen परिवार उसी install नाम से लेखक की दूसरी रिपॉज़िटरी में चले गए। scripts के लिए Node 22+ और लोकल Chrome/Edge/Chromium चाहिए, WebP व मोबाइल क्रॉप हेतु ffmpeg वैकल्पिक; कुछ इंस्टॉल नहीं होता और API key नहीं चाहिए, साथ आती Wikimedia Commons तस्वीरें offline चलती हैं जबकि और तस्वीरें या icons लाने में नेटवर्क लगता है। figma.com / x.ai का स्तर लेखक का स्वयं का लक्ष्य है, थर्ड-पार्टी बेंचमार्क नहीं; README में प्रायोजक, लेखक के TasteCode डेस्कटॉप ऐप का प्रचार और «कोई आधिकारिक टोकन नहीं» नोटिस है।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 31 कमिट, 90 दिन में 167 कमिट।
+- लाइसेंस: [MIT](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/LICENSE); खुला लाइसेंस सत्यापित। जड़ LICENSE MIT है (Copyright 2026 Leonxlnx); साथ आती या fetched Wikimedia Commons तस्वीरें अपने लाइसेंस व attribution पर रहती हैं, और स्थानांतरित skill रिपॉज़िटरी तथा TasteCode ऐप अलग लाइसेंस पर हैं।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L74) · [स्रोत2](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L99) · [स्रोत3](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L144) · [स्रोत4](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L167)।
 
 ## [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 
@@ -119,9 +129,19 @@ coding agent के लिए डिज़ाइन शब्दावली, �
 
 - श्रेणी: फ्रंटएंड डिज़ाइन, मोशन और समीक्षा Skills; मुख्य उम्मीदवार।
 - लागू सीमा: नियम और जनरेटेड परिणाम डिज़ाइन की शुरुआत मात्र हैं; एक्सेसिबिलिटी और अंतिम कार्यान्वयन परीक्षण माँगते हैं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 50 कमिट, 90 दिन में 92 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 51 कमिट, 90 दिन में 93 कमिट।
 - लाइसेंस: [MIT](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/7436a6e0b6dc3add7c12d5b6ef1ccd3d410dd7fd/LICENSE); खुला लाइसेंस सत्यापित। रिपॉज़िटरी की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी सामग्री, फ़ॉन्ट, डेटा और होस्टेड सेवाएँ कोड लाइसेंस से स्वतः अनुमति नहीं पातीं।
 - फ़ंक्शन सत्यापन: 2026-11-18; [स्रोत1](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/7436a6e0b6dc3add7c12d5b6ef1ccd3d410dd7fd/README.md#L30)।
+
+## [Hallmark](https://github.com/Nutlope/hallmark)
+
+Together AI की anti-AI-slop design skill: पचास material themes में से तीन बाँटती है, पेज को प्रोडक्ट के काम के अनुसार बनाती है, और contrast, focus, reduced motion, गढ़े तथ्य व टूटे मोबाइल layout पर Floor/Reflex स्तर के gates लगाती है।
+
+- श्रेणी: फ्रंटएंड डिज़ाइन, मोशन और समीक्षा Skills; मुख्य उम्मीदवार।
+- लागू सीमा: Node 18+ चाहिए और browser checks (sloplint --render, screenshots) के लिए लोकल ब्राउज़र। 755 तस्वीरें केवल Wikimedia Commons लिंक की सूची हैं, रिपॉज़िटरी में इमेज फ़ाइलें नहीं, हर तस्वीर अपने लाइसेंस व credit पर। /hallmark redesign सिस्टम व layout दोबारा लिखता है (restyle के लिए keep the layout, केवल बारीकियों के लिए polish कहें) और /hallmark audit सिर्फ़ रिपोर्ट देता है। themes की संख्या और «AI जैसा नहीं दिखता» दावा लेखक का है, कोई थर्ड-पार्टी मूल्यांकन नहीं।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 26 कमिट, 90 दिन में 146 कमिट।
+- लाइसेंस: [MIT](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/LICENSE); खुला लाइसेंस सत्यापित। जड़ LICENSE MIT है; photos.json केवल Wikimedia Commons पर होस्टेड तस्वीरों के लिंक रखता है, इमेज फ़ाइलें नहीं, अतः हर तस्वीर अपना लाइसेंस व attribution रखती है।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/README.md#L3) · [स्रोत2](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/README.md#L15) · [स्रोत3](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/README.md#L23) · [स्रोत4](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/README.md#L91) · [स्रोत5](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/README.md#L114)।
 
 ## [Open Design Agent Kit](https://github.com/feimacode/open-design-agent-kit)
 
@@ -129,7 +149,7 @@ OpenDesign के डिज़ाइन Skills, ब्रांड डिज़�
 
 - श्रेणी: फ्रंटएंड डिज़ाइन, मोशन और समीक्षा Skills; मुख्य उम्मीदवार।
 - लागू सीमा: OpenDesign डेस्कटॉप ऐप नहीं है; उदाहरण, ब्रांड संसाधन और जनरेटेड परिणाम अपने-अपने उपयोग-शर्तों पर जाँचें।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 192 कमिट, 90 दिन में 478 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 186 कमिट, 90 दिन में 478 कमिट।
 - लाइसेंस: [MIT](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/LICENSE); खुला लाइसेंस सत्यापित। रिपॉज़िटरी की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी सामग्री, फ़ॉन्ट, डेटा और होस्टेड सेवाएँ कोड लाइसेंस से स्वतः अनुमति नहीं पातीं।
 - फ़ंक्शन सत्यापन: 2026-11-18; [स्रोत1](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/README.md#L7)।
 
@@ -142,6 +162,16 @@ OpenDesign के डिज़ाइन Skills, ब्रांड डिज़�
 - मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 14 कमिट, 90 दिन में 23 कमिट।
 - लाइसेंस: [MIT](https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/LICENSE); खुला लाइसेंस सत्यापित। रिपॉज़िटरी की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी सामग्री, फ़ॉन्ट, डेटा और होस्टेड सेवाएँ कोड लाइसेंस से स्वतः अनुमति नहीं पातीं।
 - फ़ंक्शन सत्यापन: 2026-11-18; [स्रोत1](https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/README.md#L11) · [स्रोत2](https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/README.md#L45)।
+
+## [Jakub Krehel Skills](https://github.com/jakubkrehel/skills)
+
+सोलह interface-engineering skills: better-interface, better-ui, better-motion, better-typography, better-colors, better-accessibility, better-layout व better-writing स्क्रीन की समीक्षा-सुधार करते हैं, interface-review branch व pull request जाँचता है, break/state-machine/variant घटकों को stress-test करते हैं, और build-design Figma फ़ाइल या डिज़ाइन इमेज से लागू करता है।
+
+- श्रेणी: फ्रंटएंड डिज़ाइन, मोशन और समीक्षा Skills; मुख्य उम्मीदवार।
+- लागू सीमा: उसी लेखक की एकल-skill रिपॉज़िटरी make-interfaces-feel-better अलग दर्ज है; विषय मिलते-जुलते हैं पर install नाम अलग। afk आपकी अनुपस्थिति में सुधार खोजकर branch पर बनाता रहता है, और upskill प्रोजेक्ट व आपके पुराने agent sessions पढ़कर skills, hooks व automations सुझाता है, इसलिए चालू करने से पहले बदलाव का दायरा और डेटा-सीमाएँ तय करें। skills केवल नियम व प्रक्रिया देते हैं; नतीजे असली ब्राउज़र, कीबोर्ड व assistive technology में जाँचने होंगे।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 41 कमिट, 90 दिन में 85 कमिट।
+- लाइसेंस: [MIT](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/LICENSE); खुला लाइसेंस सत्यापित। जड़ LICENSE MIT है; skills द्वारा उद्धृत बाहरी संसाधन, फ़ॉन्ट व नमूना मीडिया, तथा लेखक की अन्य skill रिपॉज़िटरी अलग लाइसेंस पर हैं।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L7) · [स्रोत2](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L19) · [स्रोत3](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L30) · [स्रोत4](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L33)।
 
 ## [Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill)
 
@@ -193,6 +223,16 @@ brief से डिलीवरेबल SVG और ब्रांड-गाइ
 - लाइसेंस: [MIT](https://github.com/JustineBijuPaul/frontend-ai-skills/blob/f52d23c5b8f51caefccb97ea2bc88f6db7bc6120/LICENSE); खुला लाइसेंस सत्यापित। रिपॉज़िटरी की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी सामग्री, फ़ॉन्ट, डेटा और होस्टेड सेवाएँ कोड लाइसेंस से स्वतः अनुमति नहीं पातीं।
 - फ़ंक्शन सत्यापन: 2026-11-18; [स्रोत1](https://github.com/JustineBijuPaul/frontend-ai-skills/blob/f52d23c5b8f51caefccb97ea2bc88f6db7bc6120/README.md#L5)।
 
+## [Scroll World](https://github.com/oso95/scroll-world)
+
+किसी भी ब्रांड को scroll-नियंत्रित «दुनिया में उड़ान» landing page बनाता है: AI से बने isometric दृश्य-stills और camera-flight clips फ़्रेम-लॉक होकर एक बिना-कट long take बनते हैं, और scroll केवल timeline चलाता है।
+
+- श्रेणी: फ्रंटएंड डिज़ाइन, मोशन और समीक्षा Skills; मुख्य उम्मीदवार।
+- लागू सीमा: सामग्री बनाना खर्चीला है और बाहरी सेवाओं पर निर्भर: डिफ़ॉल्ट Monid CLI (API key व बैलेंस, Seedance 2.0 प्रति clip बिल, छह-दृश्य 1080p चेन लगभग $27), stills व fallback बिलिंग हेतु Higgsfield CLI, साथ में ffmpeg/ffprobe और Python+Pillow; ChatGPT सब्सक्रिप्शन से stills के लिए Codex CLI वैकल्पिक। मोबाइल विकल्प दूसरी 9:16 चेन बनाता है और video generations दोगुने करता है। बने mp4/webp रिपॉज़िटरी में नहीं आते। अंतिम commit 2026-07-29 का है, और skill हर build पर Monid endpoint व कीमत दोबारा जाँचता है, इसलिए असली लागत प्रदाता पर निर्भर है।
+- मेंटेनेंस स्थिति: 91–365 दिन बिना कमिट; 30 दिन में 0 कमिट, 90 दिन में 0 कमिट।
+- लाइसेंस: [MIT](https://github.com/oso95/scroll-world/blob/71cc36d3bb150248ae36a2c552f9cbf88802a79c/LICENSE); खुला लाइसेंस सत्यापित। जड़ LICENSE MIT है और skill, prompts व scrub engine कवर करता है; Monid, Higgsfield, Seedance, Kling व GPT Image सेवाएँ-मॉडल अपनी शर्तों पर हैं, और बनी सामग्री प्रकाशित करने योग्य है या नहीं, अलग जाँचें।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/oso95/scroll-world/blob/71cc36d3bb150248ae36a2c552f9cbf88802a79c/README.md#L7) · [स्रोत2](https://github.com/oso95/scroll-world/blob/71cc36d3bb150248ae36a2c552f9cbf88802a79c/README.md#L49) · [स्रोत3](https://github.com/oso95/scroll-world/blob/71cc36d3bb150248ae36a2c552f9cbf88802a79c/README.md#L63) · [स्रोत4](https://github.com/oso95/scroll-world/blob/71cc36d3bb150248ae36a2c552f9cbf88802a79c/README.md#L116)।
+
 ## [Stitch Design Skills](https://github.com/google-labs-code/stitch-skills)
 
 Google Stitch के लिए आधिकारिक skills और plugins का संग्रह, Agent को उसकी डिज़ाइन फ़्लो से जोड़ता है।
@@ -243,6 +283,16 @@ Google Stitch के लिए आधिकारिक skills और plugins �
 - लाइसेंस: [MIT](https://github.com/arvindrk/extract-design-system/blob/1873741ba8dea755e35e6e15134f7918cd58e036/LICENSE); खुला लाइसेंस सत्यापित। जड़ LICENSE MIT है; जिस साइट से निकाला गया उसके ट्रेडमार्क, फ़ॉन्ट और सामग्री उसमें शामिल नहीं हैं।
 - फ़ंक्शन सत्यापन: 2026-11-26; [स्रोत1](https://github.com/arvindrk/extract-design-system/blob/1873741ba8dea755e35e6e15134f7918cd58e036/README.md#L15) · [स्रोत2](https://github.com/arvindrk/extract-design-system/blob/1873741ba8dea755e35e6e15134f7918cd58e036/README.md#L19) · [स्रोत3](https://github.com/arvindrk/extract-design-system/blob/1873741ba8dea755e35e6e15134f7918cd58e036/README.md#L31)।
 
+## [AI Website Cloner Template](https://github.com/JCodesMore/ai-website-cloner-template)
+
+coding agent को एक URL दें और वह साइट को संपादन-योग्य Next.js 16, shadcn/ui व Tailwind v4 कोड में चार चरणों से दोबारा बनाता है: map, observe, build, compare।
+
+- श्रेणी: डिज़ाइन-टू-कोड और MCP ब्रिज; मुख्य उम्मीदवार।
+- लागू सीमा: Node 24+ और browser access वाला agent चाहिए; लेखक Claude Code + Opus 5.5 सुझाता है। README का Not Intended For खंड phishing व impersonation, दूसरे का डिज़ाइन अपना बताना, और साइट की terms of service तोड़ना वर्जित करता है; logo, brand assets व मूल कॉपी उनके मालिकों की रहती है, इसलिए क्लोन से पहले अनुमति और ToS जाँच आपकी ज़िम्मेदारी है। README Swiftproxy residential proxies द्वारा प्रायोजित है, और MIT केवल टेम्पलेट व skill कोड कवर करता है, क्लोन की गई साइट के अधिकार नहीं।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 9 कमिट, 90 दिन में 21 कमिट।
+- लाइसेंस: [MIT](https://github.com/JCodesMore/ai-website-cloner-template/blob/14085f8ba2a15b5e7f509c78dfc4017dbbfced6d/LICENSE); खुला लाइसेंस सत्यापित। जड़ LICENSE MIT है और केवल टेम्पलेट तथा clone-website skill को कवर करता है; क्लोन की गई साइट के ट्रेडमार्क, सामग्री, कॉपी व सेवा-शर्तें उस grant से बाहर हैं, और README phishing, impersonation व ToS उल्लंघन स्पष्टतः मना करता है।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/JCodesMore/ai-website-cloner-template/blob/14085f8ba2a15b5e7f509c78dfc4017dbbfced6d/README.md#L7) · [स्रोत2](https://github.com/JCodesMore/ai-website-cloner-template/blob/14085f8ba2a15b5e7f509c78dfc4017dbbfced6d/README.md#L77) · [स्रोत3](https://github.com/JCodesMore/ai-website-cloner-template/blob/14085f8ba2a15b5e7f509c78dfc4017dbbfced6d/README.md#L89) · [स्रोत4](https://github.com/JCodesMore/ai-website-cloner-template/blob/14085f8ba2a15b5e7f509c78dfc4017dbbfced6d/README.md#L106)।
+
 ## [Figma MCP आधिकारिक गाइड](https://github.com/figma/mcp-server-guide)
 
 Figma की आधिकारिक ऑनबोर्डिंग गाइड; बताती है कि Agent डिज़ाइन कॉन्टेक्स्ट कैसे प्राप्त करते हैं और कुछ रिमोट राइट-वर्कफ़्लो कैसे चलते हैं।
@@ -283,13 +333,23 @@ MCP सर्विस, Figma प्लगइन और WebSocket ब्रि�
 - लाइसेंस: [MIT](https://github.com/grab/cursor-talk-to-figma-mcp/blob/ddd90f3a6d454ea0b2fc29f1b084f50fd062b880/LICENSE); खुला लाइसेंस सत्यापित। रिपॉज़िटरी की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी सामग्री, फ़ॉन्ट, डेटा और होस्टेड सेवाएँ कोड लाइसेंस से स्वतः अनुमति नहीं पातीं।
 - फ़ंक्शन सत्यापन: 2026-11-18; [स्रोत1](https://github.com/grab/cursor-talk-to-figma-mcp/blob/ddd90f3a6d454ea0b2fc29f1b084f50fd062b880/README.md#L3)।
 
+## [Archify](https://github.com/tt-a1i/archify)
+
+किसी विचार, प्रश्न या codebase को interactive HTML विज़ुअल बनाता है: 10 diagram प्रकार, 4 शैलियों में one-page उत्तर, architecture diagnosis और 1080p वीडियो सहित story walkthroughs; आउटपुट self-contained HTML है।
+
+- श्रेणी: डॉयाग्राम और विज़ुअल एक्सप्रेशन; मुख्य उम्मीदवार।
+- लागू सीमा: HTML offline खुलता है और देखने वाले को Archify इंस्टॉल नहीं करना पड़ता, पर बाहरी साइट व map लिंक के लिए नेटवर्क चाहिए। skill वैकल्पिक update reminder हेतु एक स्थिर manifest पर GET कर सकता है (सफल जाँच के बाद लगभग 24 घंटे में एक बार, केवल सामान्य HTTP metadata जाता है, कुछ डाउनलोड या इंस्टॉल नहीं होता)। README में PackyCode और Infistar जैसे API-रीसेलर प्रायोजक हैं। लाइसेंस अब Apache-2.0 है, पुरानी MIT grants लागू रहती हैं (NOTICE, LICENSE-MIT) और DeepSeek Harness adapter MIT ही है; सॉफ़्टवेयर लाइसेंस Archify ट्रेडमार्क का अधिकार नहीं देता और आपकी रचना का स्वामित्व नहीं बदलता।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 888 कमिट, 90 दिन में 2845 कमिट।
+- लाइसेंस: [Apache-2.0 + ऐतिहासिक MIT grants, DeepSeek Harness adapter MIT](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/NOTICE); मिलित/शर्तयुक्त लाइसेंस। वर्तमान LICENSE Apache-2.0 है; NOTICE commit 82c7e0f089a02a4d514714adf37dc2061682da5f से पहले मिले योगदान और पहले प्रकाशित releases के MIT terms सुरक्षित रखता है (LICENSE-MIT), अलग से versioned DeepSeek Harness adapter MIT रहता है और थर्ड-पार्टी घटक अपने लाइसेंस पर; पुनर्वितरण में NOTICE व संबंधित लाइसेंस पाठ रखना ज़रूरी है।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L13) · [स्रोत2](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L15) · [स्रोत3](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L212) · [स्रोत4](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L296) · [स्रोत5](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L567)।
+
 ## [Diagram Design](https://github.com/cathrynlavery/diagram-design)
 
 आर्किटेक्चर, फ़्लो, डेटा आदि डॉयाग्राम को ब्रांड स्टाइल वाले सेल्फ-कंटेन्ड HTML/SVG में आउटपुट करता है।
 
 - श्रेणी: डॉयाग्राम और विज़ुअल एक्सप्रेशन; मुख्य उम्मीदवार।
 - लागू सीमा: यह एक Agent Skill है; आयातित फ़ाइलों का कॉपीराइट, थर्ड-पार्टी निर्भरताएँ और एक्सेसिबिलिटी अलग से जाँचें।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 112 कमिट, 90 दिन में 386 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 106 कमिट, 90 दिन में 386 कमिट।
 - लाइसेंस: [MIT](https://github.com/cathrynlavery/diagram-design/blob/f6db0decea96de66b901331a0f79a8d4b147ebae/LICENSE); खुला लाइसेंस सत्यापित। स्वयं के कोड पर MIT लागू होता है; साथ दी गई निर्भरताएँ THIRD_PARTY_LICENSES.md में देखें।
 - फ़ंक्शन सत्यापन: 2026-11-18; [स्रोत1](https://github.com/cathrynlavery/diagram-design/blob/f6db0decea96de66b901331a0f79a8d4b147ebae/README.md#L10) · [स्रोत2](https://github.com/cathrynlavery/diagram-design/blob/f6db0decea96de66b901331a0f79a8d4b147ebae/README.md#L51)।
 
@@ -332,6 +392,16 @@ Claude Code skill जो एक प्रीमियम प्रस्तु�
 - मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 11 कमिट, 90 दिन में 11 कमिट।
 - लाइसेंस: [MIT](https://github.com/Akxan/ppt-agent-skill/blob/e2f97f46a2f92633d3f9b95a1a61b0a668c704b3/LICENSE); खुला लाइसेंस सत्यापित। जड़ LICENSE MIT है, जिसकी कॉपीराइट पंक्ति upstream लेखक sunbigfly (2025) को बताती है; ATTRIBUTIONS.md उन references उप-डायरेक्टरीज़ की सूची देता है जो sunbigfly/ppt-agent-skills से रूपांतरित हैं, अतः पुनर्वितरण में लाइसेंस और एट्रिब्यूशन दोनों रखें।
 - फ़ंक्शन सत्यापन: 2026-11-26; [स्रोत1](https://github.com/Akxan/ppt-agent-skill/blob/e2f97f46a2f92633d3f9b95a1a61b0a668c704b3/README.md#L59) · [स्रोत2](https://github.com/Akxan/ppt-agent-skill/blob/e2f97f46a2f92633d3f9b95a1a61b0a668c704b3/README.md#L69) · [स्रोत3](https://github.com/Akxan/ppt-agent-skill/blob/e2f97f46a2f92633d3f9b95a1a61b0a668c704b3/README.md#L118) · [स्रोत4](https://github.com/Akxan/ppt-agent-skill/blob/e2f97f46a2f92633d3f9b95a1a61b0a668c704b3/ATTRIBUTIONS.md#L13)।
+
+## [Frontend Slides](https://github.com/zarazhangrui/frontend-slides)
+
+HTML प्रस्तुतियों के लिए coding-agent skill: inline CSS/JS वाली एकल फ़ाइलें और शून्य dependencies, deck बनने से पहले तीन style previews, PowerPoint से वेब रूपांतरण और PDF export script।
+
+- श्रेणी: प्रस्तुति और दस्तावेज़ डिज़ाइन; मुख्य उम्मीदवार।
+- लागू सीमा: deck स्थिर 16:9 होते हैं। PPT रूपांतरण हेतु Python व python-pptx चाहिए, और PDF export Playwright से हर स्लाइड को 1920x1080 पर कैप्चर कर जोड़ता है (ज़रूरत पर Playwright स्वयं इंस्टॉल होता है), इसलिए animations कैप्चर नहीं होते। वैकल्पिक Bold template pack लेखक की दूसरी रिपॉज़िटरी beautiful-html-templates से आता है और progressively लोड होता है; उसके टेम्पलेट व मीडिया का लाइसेंस अलग जाँचें। अंतिम commit 2026-06-23 का है, यानी इस श्रेणी के दूसरे प्रोजेक्ट्स से कम सक्रिय।
+- मेंटेनेंस स्थिति: 91–365 दिन बिना कमिट; 30 दिन में 0 कमिट, 90 दिन में 0 कमिट।
+- लाइसेंस: [MIT](https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/LICENSE); खुला लाइसेंस सत्यापित। जड़ LICENSE MIT है; वैकल्पिक Bold pack लेखक की beautiful-html-templates रिपॉज़िटरी की ओर जाता है, जिसके टेम्पलेट, फ़ॉन्ट व screenshots उसी रिपॉज़िटरी की शर्तों पर हैं।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/README.md#L3) · [स्रोत2](https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/README.md#L25) · [स्रोत3](https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/README.md#L27) · [स्रोत4](https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/README.md#L578) · [स्रोत5](https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/README.md#L586)।
 
 ## [DesignBench](https://github.com/WebPAI/DesignBench)
 
