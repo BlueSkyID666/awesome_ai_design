@@ -12,7 +12,7 @@
 
 ## 当前收录
 
-**38 个项目，其中 4 个为用户参考项目，34 个为扩展收录。** 功能核验：2026-11-26；指标快照：`2026-12-01T19:54:56+00:00`（UTC）。
+**38 个项目，其中 4 个为用户参考项目，34 个为扩展收录。** 功能核验：2026-11-26；指标快照：`2026-12-03T01:04:11+00:00`（UTC）。
 
 每个分类先按维护状态分层，再综合 star（40%）、90 天默认分支提交（35%）和最近提交（25%）排序。维护分不代表设计质量、模型能力、可访问性或生产成熟度。
 
@@ -22,18 +22,18 @@
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 |
 | --- | --- | --- | --- | --- | --- |
-| [Impeccable](https://github.com/pbakaus/impeccable) | 为 coding agent 提供设计词汇、精修、批评与审查命令，用于迭代已有界面。 | 120,234 | 2,349 | 2026-12-01 | 100.0 |
-| [Penpot](https://github.com/penpot/penpot) | 可自托管的协作设计平台，提供设计 token、组件和 MCP 接口衔接设计与代码。 | 63,037 | 1,602 | 2026-12-01 | 98.3 |
-| [OpenDesign](https://github.com/nexu-io/open-design) | 用本地 coding agent 或 OpenDesign Cloud 生成遵循设计系统的原型，并在团队工作台共享与迭代。 | 110,577 | 373 | 2026-12-01 | 98.2 |
-| [Diagram Design](https://github.com/cathrynlavery/diagram-design) | 将架构、流程、数据等图解输出为带品牌样式的自包含 HTML/SVG。 | 77,060 | 377 | 2026-12-01 | 97.5 |
-| [OpenPencil（open-pencil）](https://github.com/open-pencil/open-pencil) | 具备 AI、CLI 与 MCP 的可编程设计编辑器，可打开 .fig 与 .pen 文件。 | 10,244 | 1,614 | 2026-12-01 | 92.1 |
-| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 为多个前端技术栈提供风格、配色、排版和设计系统建议的 Agent Skill。 | 156,896 | 92 | 2026-12-01 | 90.5 |
-| [OpenPencil（ZSeven-W）](https://github.com/ZSeven-W/openpencil) | 将自然语言转为画布里的可编辑界面，支持多个 Agent 并行设计和 MCP 操作。 | 7,411 | 836 | 2026-11-25 | 89.2 |
-| [Open Design Agent Kit](https://github.com/feimacode/open-design-agent-kit) | 将 OpenDesign 的设计 Skills、品牌设计系统与示例移植到 coding agent 内使用。 | 1,227 | 474 | 2026-12-01 | 84.3 |
-| [Onlook](https://github.com/onlook-dev/onlook) | 本地优先的代码可视化编辑器，由 Claude Code 或 Codex 等现有 Agent 在项目中工作。 | 28,105 | 63 | 2026-12-01 | 84.0 |
-| [Open CoDesign](https://github.com/OpenCoworkAI/open-codesign) | 本地桌面设计 Agent，将提示转为可预览的设计产物，允许连接自选模型。 | 8,311 | 150 | 2026-11-28 | 83.6 |
-| [Emil Kowalski Skills](https://github.com/emilkowalski/skills) | 为设计师和工程师提供 UI 与动效 Skills，覆盖动效选择、审查和性能改进。 | 61,846 | 21 | 2026-11-29 | 80.2 |
-| [StyleSeed](https://github.com/bitjaru/styleseed) | 为产品生成起步设计系统（外观、配色、字阶、间距、圆角、动效），把决定锁进 STYLESEED.md 与 CSS token，并让 coding agent 在后续每个页面按 74 条 craft rules 和 0–100 打分闸门守住它。 | 1,077 | 102 | 2026-11-30 | 74.9 |
+| [Impeccable](https://github.com/pbakaus/impeccable) | 为 coding agent 提供设计词汇、精修、批评与审查命令，用于迭代已有界面。 | 120,980 | 2,547 | 2026-12-03 | 100.0 |
+| [Penpot](https://github.com/penpot/penpot) | 可自托管的协作设计平台，提供设计 token、组件和 MCP 接口衔接设计与代码。 | 63,086 | 1,634 | 2026-12-02 | 98.4 |
+| [OpenDesign](https://github.com/nexu-io/open-design) | 用本地 coding agent 或 OpenDesign Cloud 生成遵循设计系统的原型，并在团队工作台共享与迭代。 | 110,761 | 369 | 2026-12-01 | 97.8 |
+| [Diagram Design](https://github.com/cathrynlavery/diagram-design) | 将架构、流程、数据等图解输出为带品牌样式的自包含 HTML/SVG。 | 77,901 | 386 | 2026-12-01 | 97.4 |
+| [OpenPencil（open-pencil）](https://github.com/open-pencil/open-pencil) | 具备 AI、CLI 与 MCP 的可编程设计编辑器，可打开 .fig 与 .pen 文件。 | 10,276 | 1,630 | 2026-12-02 | 92.1 |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 为多个前端技术栈提供风格、配色、排版和设计系统建议的 Agent Skill。 | 157,626 | 92 | 2026-12-02 | 90.4 |
+| [OpenPencil（ZSeven-W）](https://github.com/ZSeven-W/openpencil) | 将自然语言转为画布里的可编辑界面，支持多个 Agent 并行设计和 MCP 操作。 | 7,423 | 825 | 2026-11-25 | 88.9 |
+| [Onlook](https://github.com/onlook-dev/onlook) | 本地优先的代码可视化编辑器，由 Claude Code 或 Codex 等现有 Agent 在项目中工作。 | 28,136 | 78 | 2026-12-02 | 85.1 |
+| [Open Design Agent Kit](https://github.com/feimacode/open-design-agent-kit) | 将 OpenDesign 的设计 Skills、品牌设计系统与示例移植到 coding agent 内使用。 | 1,233 | 478 | 2026-12-02 | 84.3 |
+| [Open CoDesign](https://github.com/OpenCoworkAI/open-codesign) | 本地桌面设计 Agent，将提示转为可预览的设计产物，允许连接自选模型。 | 8,313 | 150 | 2026-11-28 | 83.3 |
+| [Emil Kowalski Skills](https://github.com/emilkowalski/skills) | 为设计师和工程师提供 UI 与动效 Skills，覆盖动效选择、审查和性能改进。 | 62,199 | 23 | 2026-12-02 | 81.1 |
+| [StyleSeed](https://github.com/bitjaru/styleseed) | 为产品生成起步设计系统（外观、配色、字阶、间距、圆角、动效），把决定锁进 STYLESEED.md 与 CSS token，并让 coding agent 在后续每个页面按 74 条 craft rules 和 0–100 打分闸门守住它。 | 1,077 | 98 | 2026-11-30 | 74.4 |
 
 ## 分类目录
 
@@ -44,8 +44,8 @@
 | 设计 Agent 与原型工作台 | 5 | OpenDesign、Open CoDesign、GitHub Replica |
 | 可编辑画布与矢量设计 | 5 | Penpot、OpenPencil（open-pencil）、OpenPencil（ZSeven-W） |
 | 前端设计、动效与审查 Skills | 9 | Impeccable、UI UX Pro Max、Open Design Agent Kit |
-| 设计系统与 DESIGN.md | 5 | Stitch Design Skills、StyleSeed、Google DESIGN.md |
-| 设计转代码与 MCP 桥接 | 4 | Screenshot to Code、Figma MCP 官方指南、Framelink Figma MCP |
+| 设计系统与 DESIGN.md | 5 | Stitch Design Skills、Awesome DESIGN.md、StyleSeed |
+| 设计转代码与 MCP 桥接 | 4 | Figma MCP 官方指南、Screenshot to Code、Framelink Figma MCP |
 | 图解与视觉表达 | 3 | Diagram Design、Excalidraw MCP Server、Spotkit |
 | 平面与图像设计 | 1 | Vane GPT Image Skills |
 | 演示与文档设计 | 1 | PPT Agent Skill |
@@ -56,80 +56,80 @@
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [OpenDesign](https://github.com/nexu-io/open-design) · ★用户参考 | 用本地 coding agent 或 OpenDesign Cloud 生成遵循设计系统的原型，并在团队工作台共享与迭代。 | 110,577 | 373 | 2026-12-01 | 98.2 | Apache-2.0 |
-| [Open CoDesign](https://github.com/OpenCoworkAI/open-codesign) | 本地桌面设计 Agent，将提示转为可预览的设计产物，允许连接自选模型。 | 8,311 | 150 | 2026-11-28 | 83.6 | MIT |
-| [GitHub Replica](https://github.com/github/replica) · ★用户参考 | 使用团队已有组件、模式和设计指导，通过 GitHub Copilot 生成并迭代交互原型。 | 421 | 156 | 2026-11-30 | 74.1 | MIT |
-| [LangChain Content Studio](https://github.com/langchain-ai/design-agent) | 面向团队的品牌设计 Agent，从 Slack 接收素材与需求，交付平面图、演示或动态内容。 | 784 | 78 | 2026-11-30 | 72.5 | Apache-2.0 |
-| [fx0](https://github.com/vercel-labs/fx0) | 基于 libfx 的轻量设计 Agent，用自然语言迭代并导出单文件 HTML 页面。 | 448 | 134 | 2026-11-18 | 70.3 | Apache-2.0 |
+| [OpenDesign](https://github.com/nexu-io/open-design) · ★用户参考 | 用本地 coding agent 或 OpenDesign Cloud 生成遵循设计系统的原型，并在团队工作台共享与迭代。 | 110,761 | 369 | 2026-12-01 | 97.8 | Apache-2.0 |
+| [Open CoDesign](https://github.com/OpenCoworkAI/open-codesign) | 本地桌面设计 Agent，将提示转为可预览的设计产物，允许连接自选模型。 | 8,313 | 150 | 2026-11-28 | 83.3 | MIT |
+| [GitHub Replica](https://github.com/github/replica) · ★用户参考 | 使用团队已有组件、模式和设计指导，通过 GitHub Copilot 生成并迭代交互原型。 | 430 | 156 | 2026-11-30 | 73.8 | MIT |
+| [LangChain Content Studio](https://github.com/langchain-ai/design-agent) | 面向团队的品牌设计 Agent，从 Slack 接收素材与需求，交付平面图、演示或动态内容。 | 789 | 78 | 2026-11-30 | 72.2 | Apache-2.0 |
+| [fx0](https://github.com/vercel-labs/fx0) | 基于 libfx 的轻量设计 Agent，用自然语言迭代并导出单文件 HTML 页面。 | 449 | 134 | 2026-11-18 | 70.0 | Apache-2.0 |
 
 ### 可编辑画布与矢量设计
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Penpot](https://github.com/penpot/penpot) | 可自托管的协作设计平台，提供设计 token、组件和 MCP 接口衔接设计与代码。 | 63,037 | 1,602 | 2026-12-01 | 98.3 | MPL-2.0 |
-| [OpenPencil（open-pencil）](https://github.com/open-pencil/open-pencil) | 具备 AI、CLI 与 MCP 的可编程设计编辑器，可打开 .fig 与 .pen 文件。 | 10,244 | 1,614 | 2026-12-01 | 92.1 | MIT |
-| [OpenPencil（ZSeven-W）](https://github.com/ZSeven-W/openpencil) | 将自然语言转为画布里的可编辑界面，支持多个 Agent 并行设计和 MCP 操作。 | 7,411 | 836 | 2026-11-25 | 89.2 | MIT |
-| [Onlook](https://github.com/onlook-dev/onlook) | 本地优先的代码可视化编辑器，由 Claude Code 或 Codex 等现有 Agent 在项目中工作。 | 28,105 | 63 | 2026-12-01 | 84.0 | Apache-2.0 |
-| [Velloo](https://github.com/velloo-design/velloo) | 让 coding agent 使用现有应用组件在本地画布探索多个方向，再将选中的设计写回应用。 | 10 | 226 | 2026-12-01 | 63.8 | Apache-2.0 |
+| [Penpot](https://github.com/penpot/penpot) | 可自托管的协作设计平台，提供设计 token、组件和 MCP 接口衔接设计与代码。 | 63,086 | 1,634 | 2026-12-02 | 98.4 | MPL-2.0 |
+| [OpenPencil（open-pencil）](https://github.com/open-pencil/open-pencil) | 具备 AI、CLI 与 MCP 的可编程设计编辑器，可打开 .fig 与 .pen 文件。 | 10,276 | 1,630 | 2026-12-02 | 92.1 | MIT |
+| [OpenPencil（ZSeven-W）](https://github.com/ZSeven-W/openpencil) | 将自然语言转为画布里的可编辑界面，支持多个 Agent 并行设计和 MCP 操作。 | 7,423 | 825 | 2026-11-25 | 88.9 | MIT |
+| [Onlook](https://github.com/onlook-dev/onlook) | 本地优先的代码可视化编辑器，由 Claude Code 或 Codex 等现有 Agent 在项目中工作。 | 28,136 | 78 | 2026-12-02 | 85.1 | Apache-2.0 |
+| [Velloo](https://github.com/velloo-design/velloo) | 让 coding agent 使用现有应用组件在本地画布探索多个方向，再将选中的设计写回应用。 | 10 | 217 | 2026-12-01 | 63.3 | Apache-2.0 |
 
 ### 前端设计、动效与审查 Skills
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Impeccable](https://github.com/pbakaus/impeccable) | 为 coding agent 提供设计词汇、精修、批评与审查命令，用于迭代已有界面。 | 120,234 | 2,349 | 2026-12-01 | 100.0 | Apache-2.0 |
-| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 为多个前端技术栈提供风格、配色、排版和设计系统建议的 Agent Skill。 | 156,896 | 92 | 2026-12-01 | 90.5 | MIT |
-| [Open Design Agent Kit](https://github.com/feimacode/open-design-agent-kit) | 将 OpenDesign 的设计 Skills、品牌设计系统与示例移植到 coding agent 内使用。 | 1,227 | 474 | 2026-12-01 | 84.3 | MIT |
-| [Emil Kowalski Skills](https://github.com/emilkowalski/skills) · ★用户参考 | 为设计师和工程师提供 UI 与动效 Skills，覆盖动效选择、审查和性能改进。 | 61,846 | 21 | 2026-11-29 | 80.2 | MIT |
-| [Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill) · 许可注意 | 从 brief 到可交付 SVG 与品牌规范的 logo 设计技能，附 1,400+ 真实 logo 参考库、几何与光学修正规则和无依赖 Python 检查工具。 | 8,264 | 32 | 2026-11-13 | 71.5 | MIT（代码与技能）+ 第三方商标 logo 库除外 |
-| [cc-skills](https://github.com/samber/cc-skills) | 跨领域 Agent Skills 合集，按需加载；设计线里的 frontend-design-deslop 负责去掉前端的“AI 味”。 | 359 | 8 | 2026-12-01 | 57.7 | MIT |
-| [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) | 聚焦界面细节的 agent 技能：动效、字体、图标、hover 状态、光学对齐与同心圆角等，一条 skills CLI 命令安装。 | 4,427 | 2 | 2026-11-18 | 56.8 | MIT |
-| [Better Design](https://github.com/Moddingflow/better-design) | 给 coding agent 一套可复用的界面设计流程：产品专属艺术指导、共享 DESIGN.md、量化排版与控件规格，并附校验脚本与可点击演示。 | 114 | 9 | 2026-10-27 | 46.3 | MIT |
-| [Frontend AI Skills](https://github.com/JustineBijuPaul/frontend-ai-skills) | 可按需加载的模块化前端 Skills，覆盖动效、交互和可访问性等主题。 | 13 | 86 | 2026-09-04 | 43.7 | MIT |
+| [Impeccable](https://github.com/pbakaus/impeccable) | 为 coding agent 提供设计词汇、精修、批评与审查命令，用于迭代已有界面。 | 120,980 | 2,547 | 2026-12-03 | 100.0 | Apache-2.0 |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 为多个前端技术栈提供风格、配色、排版和设计系统建议的 Agent Skill。 | 157,626 | 92 | 2026-12-02 | 90.4 | MIT |
+| [Open Design Agent Kit](https://github.com/feimacode/open-design-agent-kit) | 将 OpenDesign 的设计 Skills、品牌设计系统与示例移植到 coding agent 内使用。 | 1,233 | 478 | 2026-12-02 | 84.3 | MIT |
+| [Emil Kowalski Skills](https://github.com/emilkowalski/skills) · ★用户参考 | 为设计师和工程师提供 UI 与动效 Skills，覆盖动效选择、审查和性能改进。 | 62,199 | 23 | 2026-12-02 | 81.1 | MIT |
+| [Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill) · 许可注意 | 从 brief 到可交付 SVG 与品牌规范的 logo 设计技能，附 1,400+ 真实 logo 参考库、几何与光学修正规则和无依赖 Python 检查工具。 | 8,385 | 32 | 2026-11-13 | 71.2 | MIT（代码与技能）+ 第三方商标 logo 库除外 |
+| [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) | 聚焦界面细节的 agent 技能：动效、字体、图标、hover 状态、光学对齐与同心圆角等，一条 skills CLI 命令安装。 | 4,446 | 4 | 2026-12-02 | 63.0 | MIT |
+| [cc-skills](https://github.com/samber/cc-skills) | 跨领域 Agent Skills 合集，按需加载；设计线里的 frontend-design-deslop 负责去掉前端的“AI 味”。 | 368 | 8 | 2026-12-01 | 57.4 | MIT |
+| [Better Design](https://github.com/Moddingflow/better-design) | 给 coding agent 一套可复用的界面设计流程：产品专属艺术指导、共享 DESIGN.md、量化排版与控件规格，并附校验脚本与可点击演示。 | 117 | 9 | 2026-10-27 | 46.2 | MIT |
+| [Frontend AI Skills](https://github.com/JustineBijuPaul/frontend-ai-skills) | 可按需加载的模块化前端 Skills，覆盖动效、交互和可访问性等主题。 | 13 | 86 | 2026-09-04 | 43.6 | MIT |
 
 ### 设计系统与 DESIGN.md
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Stitch Design Skills](https://github.com/google-labs-code/stitch-skills) | 面向 Google Stitch 的官方技能和插件集合，连接 Agent 与其设计流程。 | 15,222 | 56 | 2026-12-01 | 81.2 | Apache-2.0 |
-| [StyleSeed](https://github.com/bitjaru/styleseed) | 为产品生成起步设计系统（外观、配色、字阶、间距、圆角、动效），把决定锁进 STYLESEED.md 与 CSS token，并让 coding agent 在后续每个页面按 74 条 craft rules 和 0–100 打分闸门守住它。 | 1,077 | 102 | 2026-11-30 | 74.9 | MIT |
-| [Google DESIGN.md](https://github.com/google-labs-code/design.md) | 视觉身份描述规范，将机器可读的设计 token 和供 Agent 阅读的设计原则放在同一文件。 | 29,259 | 9 | 2026-11-18 | 70.2 | Apache-2.0 |
-| [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) | 汇集可复用的 DESIGN.md 参考文档，为 Agent 提供品牌风格、排版、色彩和组件约定。 | 130,207 | 8 | 2026-10-28 | 69.5 | MIT |
-| [extract-design-system](https://github.com/arvindrk/extract-design-system) | 从任意公开网站逆向出颜色、字体、间距、圆角与阴影等 design tokens，输出 W3C 兼容 tokens.json 与 CSS 自定义属性文件。 | 355 | 0 | 2026-06-19 | 24.4 | MIT |
+| [Stitch Design Skills](https://github.com/google-labs-code/stitch-skills) | 面向 Google Stitch 的官方技能和插件集合，连接 Agent 与其设计流程。 | 15,719 | 56 | 2026-12-01 | 81.0 | Apache-2.0 |
+| [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) | 汇集可复用的 DESIGN.md 参考文档，为 Agent 提供品牌风格、排版、色彩和组件约定。 | 131,333 | 10 | 2026-12-02 | 78.5 | MIT |
+| [StyleSeed](https://github.com/bitjaru/styleseed) | 为产品生成起步设计系统（外观、配色、字阶、间距、圆角、动效），把决定锁进 STYLESEED.md 与 CSS token，并让 coding agent 在后续每个页面按 74 条 craft rules 和 0–100 打分闸门守住它。 | 1,077 | 98 | 2026-11-30 | 74.4 | MIT |
+| [Google DESIGN.md](https://github.com/google-labs-code/design.md) | 视觉身份描述规范，将机器可读的设计 token 和供 Agent 阅读的设计原则放在同一文件。 | 29,305 | 9 | 2026-11-18 | 69.9 | Apache-2.0 |
+| [extract-design-system](https://github.com/arvindrk/extract-design-system) | 从任意公开网站逆向出颜色、字体、间距、圆角与阴影等 design tokens，输出 W3C 兼容 tokens.json 与 CSS 自定义属性文件。 | 360 | 0 | 2026-06-19 | 24.4 | MIT |
 
 ### 设计转代码与 MCP 桥接
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Screenshot to Code](https://github.com/abi/screenshot-to-code) | 利用模型将截图、原型、Figma 设计或屏幕录制转为界面代码。 | 81,536 | 6 | 2026-11-15 | 71.1 | MIT |
-| [Figma MCP 官方指南](https://github.com/figma/mcp-server-guide) · 许可注意 | Figma 官方接入指南，说明 Agent 获取设计上下文及部分远程写入工作流。 | 2,252 | 29 | 2026-11-30 | 70.7 | 未确认 |
-| [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP) | 向 coding agent 提供 Figma 文件的设计上下文，辅助实现已有界面。 | 16,359 | 0 | 2026-06-24 | 37.9 | MIT |
-| [Talk to Figma MCP](https://github.com/grab/cursor-talk-to-figma-mcp) | 通过 MCP 服务、Figma 插件和 WebSocket 桥让 Agent 读取与修改 Figma 设计。 | 7,143 | 0 | 2026-07-26 | 36.8 | MIT |
+| [Figma MCP 官方指南](https://github.com/figma/mcp-server-guide) · 许可注意 | Figma 官方接入指南，说明 Agent 获取设计上下文及部分远程写入工作流。 | 2,256 | 30 | 2026-12-02 | 71.1 | 未确认 |
+| [Screenshot to Code](https://github.com/abi/screenshot-to-code) | 利用模型将截图、原型、Figma 设计或屏幕录制转为界面代码。 | 81,552 | 6 | 2026-11-15 | 70.8 | MIT |
+| [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP) | 向 coding agent 提供 Figma 文件的设计上下文，辅助实现已有界面。 | 16,368 | 0 | 2026-06-24 | 37.9 | MIT |
+| [Talk to Figma MCP](https://github.com/grab/cursor-talk-to-figma-mcp) | 通过 MCP 服务、Figma 插件和 WebSocket 桥让 Agent 读取与修改 Figma 设计。 | 7,144 | 0 | 2026-07-26 | 36.8 | MIT |
 
 ### 图解与视觉表达
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Diagram Design](https://github.com/cathrynlavery/diagram-design) · ★用户参考 | 将架构、流程、数据等图解输出为带品牌样式的自包含 HTML/SVG。 | 77,060 | 377 | 2026-12-01 | 97.5 | MIT |
-| [Excalidraw MCP Server](https://github.com/yctimlin/mcp_excalidraw) | 提供可读写的 Excalidraw 画布，通过 CLI、Skill 或 MCP 修改并保存图解。 | 2,712 | 34 | 2026-11-28 | 71.6 | MIT |
-| [Spotkit](https://github.com/Devesh-Shirsath/spotkit) | 把功能描述转成真正 SVG（不是位图）的抽象产品插图技能：先问功能实际做什么、表达何种关系，再选 2-5 个 UI 原语与版式。 | 173 | 33 | 2026-10-08 | 51.4 | MIT |
+| [Diagram Design](https://github.com/cathrynlavery/diagram-design) · ★用户参考 | 将架构、流程、数据等图解输出为带品牌样式的自包含 HTML/SVG。 | 77,901 | 386 | 2026-12-01 | 97.4 | MIT |
+| [Excalidraw MCP Server](https://github.com/yctimlin/mcp_excalidraw) | 提供可读写的 Excalidraw 画布，通过 CLI、Skill 或 MCP 修改并保存图解。 | 2,714 | 34 | 2026-11-28 | 71.3 | MIT |
+| [Spotkit](https://github.com/Devesh-Shirsath/spotkit) | 把功能描述转成真正 SVG（不是位图）的抽象产品插图技能：先问功能实际做什么、表达何种关系，再选 2-5 个 UI 原语与版式。 | 176 | 33 | 2026-10-08 | 51.3 | MIT |
 
 ### 平面与图像设计
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Vane GPT Image Skills](https://github.com/VaneAi888/vane-gpt-image-skills) | GPT Image 生图玩法合集，含 36 种版式的电影级海报设计：按影片情绪、故事与素材选构图、设计片名与信息层级，交付方案、可复制提示词或实际图片。 | 1,603 | 51 | 2026-11-24 | 70.8 | MIT |
+| [Vane GPT Image Skills](https://github.com/VaneAi888/vane-gpt-image-skills) | GPT Image 生图玩法合集，含 36 种版式的电影级海报设计：按影片情绪、故事与素材选构图、设计片名与信息层级，交付方案、可复制提示词或实际图片。 | 1,617 | 52 | 2026-12-02 | 72.9 | MIT |
 
 ### 演示与文档设计
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [PPT Agent Skill](https://github.com/Akxan/ppt-agent-skill) | 模拟高价 PPT 设计公司流程的 Claude Code Skill：需求调研→资料搜集→大纲→策划稿→HTML 设计稿→SVG+PPTX 后处理，把一句话变成可编辑演示稿。 | 244 | 11 | 2026-11-18 | 54.7 | MIT |
+| [PPT Agent Skill](https://github.com/Akxan/ppt-agent-skill) | 模拟高价 PPT 设计公司流程的 Claude Code Skill：需求调研→资料搜集→大纲→策划稿→HTML 设计稿→SVG+PPTX 后处理，把一句话变成可编辑演示稿。 | 249 | 11 | 2026-11-18 | 54.5 | MIT |
 
 ### 论文、基准与数据集
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [DesignBench](https://github.com/WebPAI/DesignBench) · 许可注意 | 用于评估多框架前端代码生成、编辑与修复的研究基准。 | 62 | 0 | 2026-07-27 | 20.5 | 未确认 |
+| [DesignBench](https://github.com/WebPAI/DesignBench) · 许可注意 | 用于评估多框架前端代码生成、编辑与修复的研究基准。 | 62 | 0 | 2026-07-27 | 20.4 | 未确认 |
 | [Design2Code](https://github.com/NoviScl/Design2Code) | 以真实网页的截图到代码为任务，提供数据与自动评估工具。 | 605 | 0 | 2024-11-02 | 22.3 | MIT |
 | [WebDesignAgent](https://github.com/DAMO-NLP-SG/WebDesignAgent) | 网站生成研究原型，展示由描述、参考布局、图像和反馈驱动的设计流程。 | 267 | 0 | 2024-09-20 | 19.4 | Apache-2.0 |
 
@@ -137,8 +137,8 @@
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [SuperDesign IDE 扩展（旧版）](https://github.com/superdesigndev/superdesign) · 归档/历史 · 许可注意 | 保留原开放代码的 IDE 界面设计扩展，当前同名产品已改为 Web 应用。 | 7,660 | 0 | 2026-06-29 | 35.5 | AGPL-3.0 + 商业条款 |
-| [Penpot MCP（旧仓库）](https://github.com/penpot/penpot-mcp) · 归档/历史 | 历史独立仓库的内容已并入 Penpot 主仓库的 mcp 目录。 | 537 | 0 | 2026-03-19 | 23.3 | MPL-2.0 |
+| [SuperDesign IDE 扩展（旧版）](https://github.com/superdesigndev/superdesign) · 归档/历史 · 许可注意 | 保留原开放代码的 IDE 界面设计扩展，当前同名产品已改为 Web 应用。 | 7,665 | 0 | 2026-06-29 | 35.5 | AGPL-3.0 + 商业条款 |
+| [Penpot MCP（旧仓库）](https://github.com/penpot/penpot-mcp) · 归档/历史 | 历史独立仓库的内容已并入 Penpot 主仓库的 mcp 目录。 | 538 | 0 | 2026-03-19 | 23.3 | MPL-2.0 |
 
 ## 怎么选
 
